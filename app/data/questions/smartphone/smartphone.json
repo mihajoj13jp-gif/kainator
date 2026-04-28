@@ -1,0 +1,467 @@
+{
+  "category": "smartphone",
+  "start_id": 1,
+  "max_questions": 20,
+  "questions": [
+    {
+      "id": 1,
+      "text": "毎日使う大切なお宝だわん！予算はどのくらいを考えてますわん？",
+      "options": [
+        { "label": "3〜5万円くらいで、安くて良いものがいいわん", "score": 0, "next": 2, "maxPrice": 50000 },
+        { "label": "8〜12万円くらいの、失敗しない標準モデルがいいわん", "score": 1, "next": 2, "minPrice": 80000, "maxPrice": 120000 },
+        { "label": "15万円以上！長く使える最高級の性能が欲しいわん", "score": 2, "next": 2, "minPrice": 150000 }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "今使っているスマホ（あるいは使い慣れているもの）はどっちだわん？",
+      "options": [
+        { "label": "iPhone（アイフォン）だわん", "score": 1, "next": 12 },
+        { "label": "Android（アンドロイド）だわん", "score": 0, "next": 22 },
+        { "label": "こだわりはないから、今の自分に合う方を選びたいわん", "score": 2, "next": 3 }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "「写真や動画の綺麗さ」はどのくらい重視するわん？",
+      "options": [
+        { "label": "プロ並みの写真や、背景がボケる動画を撮りたいわん！", "score": 2, "next": 31 },
+        { "label": "SNSに載せるのに困らない、そこそこの綺麗さがいいわん", "score": 1, "next": 4 },
+        { "label": "記録として写れば十分だわん", "score": 0, "next": 4 }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "スマホの「サイズ」はどっちが好みだわん？",
+      "options": [
+        { "label": "片手で楽に操作できて、ポケットに収まる「小さめ」", "score": 0, "next": 33 },
+        { "label": "動画やニュースが大きく見える「大画面」がいいわん", "score": 2, "next": 35 },
+        { "label": "持ちやすさと見やすさのバランスがいい「標準」がいいわん", "score": 1, "next": 5 }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "重いゲーム（最新の3Dゲームや対戦ゲーム）をバリバリ遊ぶわん？",
+      "options": [
+        { "label": "カクつかずにヌルヌル動くのが絶対条件だわん！", "score": 2, "next": 37 },
+        { "label": "たまにパズルや簡単なゲームをする程度だわん", "score": 1, "next": 6 },
+        { "label": "ゲームは全然しないわん", "score": 0, "next": 6 }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "「電池の持ち」についてはどう思うわん？",
+      "options": [
+        { "label": "朝から晩まで充電器を持ち歩かずに使いたいわん", "score": 2, "next": 39 },
+        { "label": "1日持てば十分だわん", "score": 1, "next": 7 },
+        { "label": "家や職場ですぐ充電できるから気にしないわん", "score": 0, "next": 7 }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "「おサイフケータイ」や「防水」は、生活に欠かせないわん？",
+      "options": [
+        { "label": "電車に乗るのもお風呂で使うのも必須だわん！", "score": 2, "next": 41 },
+        { "label": "防水があれば安心だわん", "score": 1, "next": 8 },
+        { "label": "特になくても困らないわん", "score": 0, "next": 8 }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "ロック解除は「指紋」と「顔」、どっちが楽だと思うわん？",
+      "options": [
+        { "label": "マスクをしてても確実な「指紋」がいいわん", "score": 1, "next": 9 },
+        { "label": "画面を見るだけの「顔認証」がスマートだわん", "score": 2, "next": 9 },
+        { "label": "どっちも使えるのが一番だわん！", "score": 0, "next": 9 }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Amazonが整備した保証付きの「中古（リファービッシュ品）」ってお得だと思うわん？",
+      "options": [
+        { "label": "安くなるなら中古でも全然OKだわん", "score": 0, "next": 43 },
+        { "label": "やっぱり新品じゃないと安心できないわん", "score": 2, "next": 10 },
+        { "label": "プロが整備した保証付きなら検討したいわん", "score": 1, "next": 43 }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "「折りたたみスマホ」みたいな、最先端の変わった形に興味あるわん？",
+      "options": [
+        { "label": "未来感があってワクワクするから試したいわん！", "score": 2, "next": 45 },
+        { "label": "普通の使いやすい形が一番落ち着くわん", "score": 0, "next": 11 },
+        { "label": "みんなが使い始めたら検討するわん", "score": 1, "next": 11 }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "最後に、お宝の「色」や「デザイン」でお洒落を楽しみたいわん？",
+      "options": [
+        { "label": "持っているだけでテンションが上がるデザインがいいわん", "score": 2, "next": null, "keywords": ["スマートフォン おしゃれ カラー"] },
+        { "label": "ケースを付けるから、本体は何でもいいわん", "score": 0, "next": null, "keywords": ["スマートフォン コスパ 人気"] },
+        { "label": "シンプルで飽きがこないのが一番だわん", "score": 1, "next": null, "keywords": ["スマートフォン シンプル 定番"] }
+      ]
+    },
+
+    {
+      "id": 12,
+      "text": "iPhoneはいくつかラインナップがあるわん。どのグレードが気になるわん？",
+      "options": [
+        { "label": "コスパ重視！iPhone SEや入門モデルがいいわん", "score": 0, "next": 13 },
+        { "label": "定番のiPhone 16シリーズ（標準・Plus）がいいわん", "score": 1, "next": 14 },
+        { "label": "妥協なし！iPhone 16 Pro / Pro Maxが欲しいわん", "score": 2, "next": 17 }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "iPhone SEを選ぶなら、「ストレージ」はどのくらい必要だわん？",
+      "options": [
+        { "label": "64GB、最低限で十分だわん", "score": 0, "next": null, "keywords": ["iPhone SE 第3世代 64GB"], "maxPrice": 62800 },
+        { "label": "128GBくらいが安心だわん", "score": 1, "next": null, "keywords": ["iPhone SE 第3世代 128GB"] },
+        { "label": "256GB！写真や動画をたっぷり入れたいわん", "score": 2, "next": null, "keywords": ["iPhone SE 第3世代 256GB"] }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "iPhone 16シリーズ、画面サイズはどちらが好みだわん？",
+      "options": [
+        { "label": "6.1インチのコンパクトな「iPhone 16」がいいわん", "score": 1, "next": 15 },
+        { "label": "6.7インチの大画面「iPhone 16 Plus」がいいわん", "score": 2, "next": 16 },
+        { "label": "どちらでもいいわん、他の条件で決めたいわん", "score": 0, "next": 15 }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "iPhone 16、お気に入りのカラーはあるわん？",
+      "options": [
+        { "label": "定番のブラックかホワイトで間違いないわん", "score": 0, "next": null, "keywords": ["iPhone 16 ブラック SIMフリー", "iPhone 16 ホワイト"] },
+        { "label": "ティールやピンクなど、個性的なカラーがいいわん", "score": 2, "next": null, "keywords": ["iPhone 16 ティール", "iPhone 16 ウルトラマリン"] },
+        { "label": "どれでも、とにかくiPhone 16が欲しいわん", "score": 1, "next": null, "keywords": ["iPhone 16 SIMフリー 新品"] }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "iPhone 16 Plus、ストレージは何GBにするわん？",
+      "options": [
+        { "label": "128GB（標準）で十分だわん", "score": 0, "next": null, "keywords": ["iPhone 16 Plus 128GB SIMフリー"] },
+        { "label": "256GBで余裕を持ちたいわん", "score": 1, "next": null, "keywords": ["iPhone 16 Plus 256GB"] },
+        { "label": "512GB、容量は妥協しないわん！", "score": 2, "next": null, "keywords": ["iPhone 16 Plus 512GB"] }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "iPhone 16 Proシリーズ、「サイズ」はどちらがいいわん？",
+      "options": [
+        { "label": "6.3インチの「iPhone 16 Pro」がちょうどいいわん", "score": 1, "next": 18 },
+        { "label": "6.9インチの最大「iPhone 16 Pro Max」が欲しいわん", "score": 2, "next": 19 },
+        { "label": "サイズより機能で選ぶので、Proならどちらでもいいわん", "score": 0, "next": 20 }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "iPhone 16 Pro、主な使い方は何だわん？",
+      "options": [
+        { "label": "カメラ！望遠や夜景を本格的に撮りたいわん", "score": 2, "next": null, "keywords": ["iPhone 16 Pro カメラ 望遠 ペリスコープ"] },
+        { "label": "動画撮影！シネマティックモードを活用したいわん", "score": 1, "next": null, "keywords": ["iPhone 16 Pro 動画 シネマティック 4K120fps"] },
+        { "label": "総合的に最高性能が欲しいわん", "score": 0, "next": null, "keywords": ["iPhone 16 Pro 256GB SIMフリー"] }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "iPhone 16 Pro Max、カラーはどれが好みだわん？",
+      "options": [
+        { "label": "落ち着いた「ブラックチタニウム」がいいわん", "score": 0, "next": null, "keywords": ["iPhone 16 Pro Max ブラックチタニウム 256GB"] },
+        { "label": "高級感ある「ホワイトチタニウム」がいいわん", "score": 1, "next": null, "keywords": ["iPhone 16 Pro Max ホワイトチタニウム"] },
+        { "label": "温かみある「デザートチタニウム」がいいわん", "score": 2, "next": null, "keywords": ["iPhone 16 Pro Max デザートチタニウム"] }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Pro、購入はどこで考えてるわん？",
+      "options": [
+        { "label": "SIMフリーをAmazonやAppleで買いたいわん", "score": 1, "next": null, "keywords": ["iPhone 16 Pro SIMフリー 新品 Apple"] },
+        { "label": "キャリア（ドコモ・au・ソフトバンク）で契約したいわん", "score": 0, "next": null, "keywords": ["iPhone 16 Pro キャリアモデル ドコモ au"] },
+        { "label": "eSIM対応のSIMフリーがいいわん", "score": 2, "next": null, "keywords": ["iPhone 16 Pro eSIM SIMフリー"] }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "（この質問には到達しない予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+
+    {
+      "id": 22,
+      "text": "Androidでブランドのこだわりはあるわん？",
+      "options": [
+        { "label": "Samsung Galaxy！安定の人気ブランドが好きだわん", "score": 2, "next": 23 },
+        { "label": "Google Pixel！AIカメラやアップデートが魅力だわん", "score": 1, "next": 26 },
+        { "label": "コスパ重視でXiaomiやOPPOなどもアリだわん", "score": 0, "next": 29 }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Galaxy、どのグレードを狙っているわん？",
+      "options": [
+        { "label": "フラグシップ！Galaxy S24 UltraやS25 Ultraが欲しいわん", "score": 2, "next": 24 },
+        { "label": "バランスのいいGalaxy S24 / S24+がいいわん", "score": 1, "next": 25 },
+        { "label": "コスパのいいGalaxy A55あたりがいいわん", "score": 0, "next": null, "keywords": ["Samsung Galaxy A55 5G Android スマートフォン"] }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Galaxy S Ultra、付属の「Sペン」は使う予定あるわん？",
+      "options": [
+        { "label": "手書きメモやイラストにガンガン使うわん！", "score": 2, "next": null, "keywords": ["Samsung Galaxy S24 Ultra Sペン 手書き 生産性"] },
+        { "label": "Sペンよりカメラや性能目当てで選んだわん", "score": 1, "next": null, "keywords": ["Samsung Galaxy S24 Ultra 200MP カメラ 10倍ズーム"] },
+        { "label": "とにかくGalaxy最強モデルが欲しいだけだわん", "score": 0, "next": null, "keywords": ["Samsung Galaxy S25 Ultra SIMフリー"] }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Galaxy S標準・Plus、画面サイズはどちらがいいわん？",
+      "options": [
+        { "label": "6.2インチのコンパクトな「Galaxy S24」がいいわん", "score": 0, "next": null, "keywords": ["Samsung Galaxy S24 SIMフリー 128GB"] },
+        { "label": "6.7インチ大画面の「Galaxy S24+」がいいわん", "score": 2, "next": null, "keywords": ["Samsung Galaxy S24+ SIMフリー 256GB"] },
+        { "label": "どちらでも、最新S25シリーズが欲しいわん", "score": 1, "next": null, "keywords": ["Samsung Galaxy S25 SIMフリー 新品"] }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Google Pixelはどのグレードを考えてるわん？",
+      "options": [
+        { "label": "最高性能の「Pixel 9 Pro」または「Pixel 9 Pro XL」だわん", "score": 2, "next": 27 },
+        { "label": "バランス型「Pixel 9」標準モデルがいいわん", "score": 1, "next": null, "keywords": ["Google Pixel 9 SIMフリー 128GB AIカメラ"] },
+        { "label": "コスパ重視で「Pixel 9a」を狙ってるわん", "score": 0, "next": null, "keywords": ["Google Pixel 9a SIMフリー コスパ"] }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Pixel 9 Pro、折りたたみの「Pixel 9 Pro Fold」も気になるわん？",
+      "options": [
+        { "label": "折りたたみに挑戦したいわん！Pixel 9 Pro Fold！", "score": 2, "next": 45 },
+        { "label": "普通のカードサイズで十分、Pixel 9 Pro（6.3インチ）がいいわん", "score": 1, "next": null, "keywords": ["Google Pixel 9 Pro SIMフリー 128GB"] },
+        { "label": "大画面のPixel 9 Pro XL（6.8インチ）がいいわん", "score": 0, "next": null, "keywords": ["Google Pixel 9 Pro XL SIMフリー 256GB"] }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "コスパAndroid、どのブランドが気になるわん？",
+      "options": [
+        { "label": "Xiaomi！ライカカメラ搭載モデルに惹かれるわん", "score": 2, "next": 30 },
+        { "label": "OPPO！スタイリッシュなデザインが好きだわん", "score": 1, "next": null, "keywords": ["OPPO Reno12 A SIMフリー Android"] },
+        { "label": "Motorola！シンプルで純正Androidがいいわん", "score": 0, "next": null, "keywords": ["motorola edge 50s SIMフリー Android"] }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Xiaomi、どのグレードを狙っているわん？",
+      "options": [
+        { "label": "ハイエンド！Xiaomi 14T Proのライカカメラが欲しいわん", "score": 2, "next": null, "keywords": ["Xiaomi 14T Pro ライカカメラ SIMフリー"] },
+        { "label": "バランスのいいXiaomi 14Tがいいわん", "score": 1, "next": null, "keywords": ["Xiaomi 14T SIMフリー 5G"] },
+        { "label": "安くてOK！Redmi Note 13シリーズがいいわん", "score": 0, "next": null, "keywords": ["Redmi Note 13 Pro SIMフリー コスパ"] }
+      ]
+    },
+
+    {
+      "id": 31,
+      "text": "プロカメラ志向のわん！特に重視するカメラ機能はどれだわん？",
+      "options": [
+        { "label": "遠くをくっきり！光学ズームや望遠レンズが欲しいわん", "score": 2, "next": 32 },
+        { "label": "暗い場所でも綺麗！夜景・低照度撮影が得意なやつだわん", "score": 1, "next": null, "keywords": ["夜景 カメラ スマートフォン 暗所撮影 Google Pixel 9 Pro"] },
+        { "label": "映像派！4K60fpsやLog動画が撮りたいわん", "score": 0, "next": null, "keywords": ["スマートフォン 4K動画 Log撮影 iPhone 16 Pro シネマティック"] }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "望遠は何倍くらい欲しいわん？",
+      "options": [
+        { "label": "5倍〜10倍の「ペリスコープ望遠」が欲しいわん！", "score": 2, "next": null, "keywords": ["ペリスコープカメラ 光学ズーム スマートフォン Galaxy S24 Ultra iPhone 16 Pro"] },
+        { "label": "3倍程度でいい、光学ズームがあれば十分だわん", "score": 1, "next": null, "keywords": ["光学3倍ズーム スマートフォン Pixel 9 Pro iPhone 16 Pro"] },
+        { "label": "とにかく最高倍率！スペースズームみたいな超望遠がいいわん", "score": 0, "next": null, "keywords": ["スマートフォン 超望遠 100倍ズーム Galaxy S24 Ultra"] }
+      ]
+    },
+
+    {
+      "id": 33,
+      "text": "コンパクト派だわん！iPhoneとAndroid、どちらが好みだわん？",
+      "options": [
+        { "label": "iPhone SE！コンパクトiPhoneといえばこれだわん", "score": 1, "next": 13 },
+        { "label": "コンパクトAndroid！Galaxyの小さいモデルなどがいいわん", "score": 0, "next": 34 },
+        { "label": "どちらでもいい、とにかく軽くて小さいのを教えてほしいわん", "score": 2, "next": 34 }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "コンパクトAndroid、重視するのはカメラ？それとも価格だわん？",
+      "options": [
+        { "label": "カメラ重視！コンパクトでも高性能がいいわん", "score": 2, "next": null, "keywords": ["Google Pixel 9 コンパクト 6.3インチ SIMフリー"] },
+        { "label": "Galaxy S24（6.2インチ）くらいのバランス型がいいわん", "score": 1, "next": null, "keywords": ["Samsung Galaxy S24 SIMフリー 6.2インチ 軽量"] },
+        { "label": "価格重視！安くて小さければOKだわん", "score": 0, "next": null, "keywords": ["コンパクトスマートフォン 軽量 SIMフリー 安い"] }
+      ]
+    },
+
+    {
+      "id": 35,
+      "text": "大画面を選ぶ一番の理由は何だわん？",
+      "options": [
+        { "label": "動画・Netflix・YouTube！映像コンテンツを大迫力で楽しみたいわん", "score": 2, "next": null, "keywords": ["大画面 スマートフォン AMOLED 6.7インチ 動画 Samsung Galaxy S24+"] },
+        { "label": "バッテリー！大きい分だけ電池が長持ちするものがいいわん", "score": 1, "next": null, "keywords": ["大容量バッテリー 大画面 スマートフォン 6.7インチ OPPO motorola"] },
+        { "label": "仕事や作業！大画面で生産性を上げたいわん", "score": 0, "next": null, "keywords": ["大画面 スマートフォン マルチタスク 生産性 Galaxy S24+"] }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+
+    {
+      "id": 37,
+      "text": "ゲーム最優先！どんなタイプのゲームをするわん？",
+      "options": [
+        { "label": "FPS・TPS！「荒野行動」や「COD Mobile」で勝ちにいくわん", "score": 2, "next": 38 },
+        { "label": "RPG・ソシャゲ！原神や崩壊スターレイルを快適にやりたいわん", "score": 1, "next": null, "keywords": ["ゲーミングスマートフォン 高性能 Snapdragon 原神 スマートフォン"] },
+        { "label": "とにかく高フレームレート！144Hz以上が欲しいわん", "score": 0, "next": null, "keywords": ["144Hz スマートフォン 高リフレッシュレート ゲーミング ASUS"] }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "FPSゲーマーに聞くわん！専用ゲーミングスマホを狙ってるわん？",
+      "options": [
+        { "label": "ASUS ROG Phone！本格ゲーミングスマホが欲しいわん", "score": 2, "next": null, "keywords": ["ASUS ROG Phone 8 ゲーミングスマートフォン 冷却 高フレームレート"] },
+        { "label": "ゲーミング専用じゃなくていい、普通のハイエンドで十分だわん", "score": 0, "next": null, "keywords": ["Snapdragon 8 Gen 3 スマートフォン FPS ゲーム SIMフリー"] },
+        { "label": "冷却ファン付きのケースも使いたいわん", "score": 1, "next": null, "keywords": ["ASUS ROG Phone 冷却 クーラー ゲーミングスマートフォン"] }
+      ]
+    },
+
+    {
+      "id": 39,
+      "text": "バッテリー重視！どんな充電スタイルが好きだわん？",
+      "options": [
+        { "label": "とにかく大容量！5000mAh以上のタフな電池が欲しいわん", "score": 2, "next": null, "keywords": ["大容量バッテリー スマートフォン 5000mAh 6000mAh 長持ち SIMフリー"] },
+        { "label": "急速充電！減ってもすぐチャージできればOKだわん", "score": 0, "next": 40 },
+        { "label": "ワイヤレス充電で置くだけ！Qi2やMagSafe対応が欲しいわん", "score": 1, "next": null, "keywords": ["Qi2 MagSafe ワイヤレス充電 スマートフォン iPhone 15W"] }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "急速充電、何ワットくらいを求めているわん？",
+      "options": [
+        { "label": "65W以上の超高速充電！30分以内に満充電にしたいわん", "score": 2, "next": null, "keywords": ["65W急速充電 スマートフォン Xiaomi OPPO 超高速 SIMフリー"] },
+        { "label": "30〜45W程度。Apple・GalaxyのデフォルトでOKだわん", "score": 1, "next": null, "keywords": ["急速充電 スマートフォン 45W Galaxy USB-C"] },
+        { "label": "MagSafe充電器と組み合わせたいわん（iPhone）", "score": 0, "next": null, "keywords": ["MagSafe 急速充電 iPhone 16 Pro 充電器セット"] }
+      ]
+    },
+
+    {
+      "id": 41,
+      "text": "おサイフケータイ必須のわん！SIMフリーとキャリア、どちらで使うわん？",
+      "options": [
+        { "label": "ドコモ・au・ソフトバンクのキャリアで契約するわん", "score": 1, "next": null, "keywords": ["おサイフケータイ 防水 スマートフォン キャリアモデル ドコモ au Xperia"] },
+        { "label": "格安SIMで使うSIMフリー！おサイフ対応を探してるわん", "score": 2, "next": null, "keywords": ["おサイフケータイ SIMフリー Google Pixel 9 防水 MVNO"] },
+        { "label": "防水さえあればOK。おサイフはなくてもいいわん", "score": 0, "next": null, "keywords": ["防水 IP68 スマートフォン SIMフリー Pixel Samsung"] }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+
+    {
+      "id": 43,
+      "text": "整備済み品を狙うわん！どちらのブランドが欲しいわん？",
+      "options": [
+        { "label": "iPhoneの整備済み・認定中古が欲しいわん", "score": 1, "next": 44 },
+        { "label": "GalaxyやPixelなどAndroidの整備済みがいいわん", "score": 0, "next": null, "keywords": ["Galaxy 整備済み品 認定中古 Samsung 保証 Pixel 中古"] },
+        { "label": "どちらでもOK！安くて程度の良いものが欲しいわん", "score": 2, "next": null, "keywords": ["スマートフォン 整備済み品 Amazonリユース品 保証付き"] }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "iPhone整備済み、どの世代を狙うわん？",
+      "options": [
+        { "label": "iPhone 15（1つ前）がコスパ良さそうで気になるわん", "score": 1, "next": null, "keywords": ["iPhone 15 整備済み品 中古 保証 SIMフリー"] },
+        { "label": "iPhone 14でも十分！安くなったモデルがいいわん", "score": 0, "next": null, "keywords": ["iPhone 14 整備済み品 中古 128GB 保証付き"] },
+        { "label": "できれば最新世代のiPhone 16の整備済みが欲しいわん", "score": 2, "next": null, "keywords": ["iPhone 16 整備済み品 認定中古 SIMフリー"] }
+      ]
+    },
+
+    {
+      "id": 45,
+      "text": "折りたたみスマホ！どんなスタイルが好みだわん？",
+      "options": [
+        { "label": "本のように開く「ブック型」！大画面タブレット感が欲しいわん", "score": 2, "next": 46 },
+        { "label": "パカッと畳める「フリップ型（縦折り）」！コンパクトに持ち運びたいわん", "score": 1, "next": 48 },
+        { "label": "折りたたみなら何でもOK、まずは試したいわん", "score": 0, "next": 46 }
+      ]
+    },
+    {
+      "id": 46,
+      "text": "ブック型折りたたみ、どのブランドが気になるわん？",
+      "options": [
+        { "label": "Samsung Galaxy Z Fold！実績ナンバーワンブランドだわん", "score": 2, "next": 47 },
+        { "label": "Google Pixel 9 Pro Fold！AIとカメラが優秀だわん", "score": 1, "next": null, "keywords": ["Google Pixel 9 Pro Fold 折りたたみ スマートフォン SIMフリー"] },
+        { "label": "OPPO Find N！コスパのいい折りたたみが欲しいわん", "score": 0, "next": null, "keywords": ["OPPO Find N3 折りたたみ スマートフォン SIMフリー"] }
+      ]
+    },
+    {
+      "id": 47,
+      "text": "Galaxy Z Fold、最新世代か、ひとつ前かで迷ってるわん？",
+      "options": [
+        { "label": "最新！Galaxy Z Fold6を新品で欲しいわん", "score": 2, "next": null, "keywords": ["Samsung Galaxy Z Fold6 折りたたみ SIMフリー 新品"] },
+        { "label": "コスパ重視！Z Fold5のほうがお得かもだわん", "score": 0, "next": null, "keywords": ["Samsung Galaxy Z Fold5 折りたたみ SIMフリー コスパ"] },
+        { "label": "最新のZ Fold7も気になるわん（発売後）", "score": 1, "next": null, "keywords": ["Samsung Galaxy Z Fold 最新 折りたたみ フラグシップ"] }
+      ]
+    },
+    {
+      "id": 48,
+      "text": "フリップ型折りたたみ、どのブランドがいいわん？",
+      "options": [
+        { "label": "Samsung Galaxy Z Flip！スタイリッシュなのが欲しいわん", "score": 2, "next": 49 },
+        { "label": "Motorola Razr！レトロ感あるデザインが好きだわん", "score": 1, "next": null, "keywords": ["Motorola Razr 50 Ultra 折りたたみ フリップ SIMフリー"] },
+        { "label": "どちらでもOK、かわいいデザインのが欲しいわん", "score": 0, "next": null, "keywords": ["折りたたみスマートフォン フリップ かわいい おしゃれ"] }
+      ]
+    },
+    {
+      "id": 49,
+      "text": "Galaxy Z Flip、最新か、コスパ重視のひとつ前かだわん？",
+      "options": [
+        { "label": "最新！Galaxy Z Flip6を新品で買うわん", "score": 2, "next": null, "keywords": ["Samsung Galaxy Z Flip6 折りたたみ SIMフリー 新品"] },
+        { "label": "コスパ重視！Z Flip5で十分だわん", "score": 0, "next": null, "keywords": ["Samsung Galaxy Z Flip5 折りたたみ SIMフリー コスパ"] },
+        { "label": "カラーバリエーションが豊富なのを選びたいわん", "score": 1, "next": null, "keywords": ["Samsung Galaxy Z Flip6 カラー おしゃれ 折りたたみ"] }
+      ]
+    },
+    {
+      "id": 50,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    }
+  ]
+}

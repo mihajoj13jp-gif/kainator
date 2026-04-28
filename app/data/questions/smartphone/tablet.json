@@ -1,0 +1,464 @@
+{
+  "category": "tablet",
+  "start_id": 1,
+  "max_questions": 20,
+  "questions": [
+    {
+      "id": 1,
+      "text": "大画面で楽しむお宝を探すわん！予算はどのくらいを考えてるわん？",
+      "options": [
+        { "label": "2万円〜3万円。安くてそこそこ動くのがいいわん", "score": 0, "next": 2, "maxPrice": 35000 },
+        { "label": "5万円〜8万円。失敗しない定番モデルがいいわん", "score": 1, "next": 2, "minPrice": 50000, "maxPrice": 80000 },
+        { "label": "10万円以上！パソコン代わりに使える高性能が欲しいわん", "score": 2, "next": 2, "minPrice": 100000 }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "一番「やりたいこと」は何だわん？",
+      "options": [
+        { "label": "YouTubeや映画を大きな画面で見たいわん", "score": 0, "next": 12 },
+        { "label": "仕事や勉強、お絵描きに使いたいわん", "score": 2, "next": 20 },
+        { "label": "電子書籍（本やマンガ）を快適に読みたいわん", "score": 1, "next": 30 }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "スマホがiPhoneなら、タブレットも「iPad」がいいわん？",
+      "options": [
+        { "label": "連携が便利なiPadがいいわん！", "score": 2, "next": 4 },
+        { "label": "安さ重視でAndroidタブレットがいいわん", "score": 0, "next": 37 },
+        { "label": "こだわりはないから、用途に合う方を選びたいわん", "score": 1, "next": 4 }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "タブレットの「重さ」は気にするわん？",
+      "options": [
+        { "label": "片手で持てるくらい軽くて小さいのがいいわん", "score": 0, "next": 5 },
+        { "label": "机に置いて使うから、画面が大きくて重くてもいいわん", "score": 2, "next": 5 },
+        { "label": "標準的なサイズ（10〜11インチ）がいいわん", "score": 1, "next": 5 }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "専用の「ペン」を使って文字を書いたり、絵を描く予定はあるわん？",
+      "options": [
+        { "label": "ノートやお絵描きにガンガン使いたいわん", "score": 2, "next": 6 },
+        { "label": "たまにメモを書く程度だわん", "score": 1, "next": 6 },
+        { "label": "ペンは使わないわん", "score": 0, "next": 6 }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "外に持ち出して「どこでもインターネット」を使いたいわん？",
+      "options": [
+        { "label": "SIMカードを挿して外でも通信したいわん", "score": 2, "next": 7 },
+        { "label": "家や職場のWi-Fiがあれば十分だわん", "score": 0, "next": 7 },
+        { "label": "スマホのテザリングで繋ぐから大丈夫だわん", "score": 1, "next": 7 }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "「キーボード」を繋げてパソコンみたいにカチャカチャ打ちたいわん？",
+      "options": [
+        { "label": "キーボード付きのケースで仕事もしたいわん", "score": 2, "next": 8 },
+        { "label": "タッチ操作だけでいいわん", "score": 0, "next": 8 },
+        { "label": "たまに長い文章を打つ時だけ繋げたいわん", "score": 1, "next": 8 }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "「本やマンガ」を読むのがメインなら、目に優しい専用端末がいいわん？",
+      "options": [
+        { "label": "目が疲れにくいKindle（キンドル）が気になるわん", "score": 1, "next": 30 },
+        { "label": "カラーで動画も見たいから普通のタブレットがいいわん", "score": 0, "next": 9 },
+        { "label": "どちらも使い分けたいわん", "score": 2, "next": 9 }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "「音質（スピーカー）」にはこだわりたいわん？",
+      "options": [
+        { "label": "映画や音楽を迫力のサウンドで楽しみたいわん", "score": 2, "next": 45 },
+        { "label": "イヤホンを使うから本体の音は何でもいいわん", "score": 0, "next": 10 },
+        { "label": "普通に聞こえれば十分だわん", "score": 1, "next": 10 }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "動画や写真を「たくさん保存」したいわん？",
+      "options": [
+        { "label": "容量が大きい、あるいはSDカードが使えるのがいいわん", "score": 2, "next": 11 },
+        { "label": "そんなに保存しないから、標準の容量でいいわん", "score": 0, "next": 11 },
+        { "label": "クラウドに保存するから気にしないわん", "score": 1, "next": 11 }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "最後に、お風呂で動画を見たり本を読んだりしたいわん？",
+      "options": [
+        { "label": "防水機能がある、もしくはお風呂で使えるのがいいわん", "score": 2, "next": null, "keywords": ["タブレット 防水 お風呂 Kindle Fire Waterproof"] },
+        { "label": "お風呂では使わないわん", "score": 0, "next": null, "keywords": ["タブレット Wi-Fi コスパ 動画 Kindle Fire Android"] },
+        { "label": "ケースに入れて使うから大丈夫だわん", "score": 1, "next": null, "keywords": ["タブレット 防水ケース iPad Android 汎用"] }
+      ]
+    },
+
+    {
+      "id": 12,
+      "text": "動画・エンタメ用！どのくらいの画面サイズを求めているわん？",
+      "options": [
+        { "label": "7〜8インチ！片手で持てるコンパクトな画面がいいわん", "score": 0, "next": 13 },
+        { "label": "10〜11インチ！標準的で見やすいサイズがいいわん", "score": 1, "next": 15 },
+        { "label": "12インチ以上！できるだけ大きい画面で楽しみたいわん", "score": 2, "next": 18 }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "コンパクトタブレット！iPhoneユーザーならiPad mini、Androidもアリだわん？",
+      "options": [
+        { "label": "iPad mini（8.3インチ）！Appleエコシステムで統一したいわん", "score": 2, "next": 14 },
+        { "label": "コスパのいいAndroid 8インチタブレットがいいわん", "score": 0, "next": null, "keywords": ["Androidタブレット 8インチ コンパクト 動画 Lenovo HUAWEI Amazon Fire"] },
+        { "label": "Amazon Fire HD 8が安くていいと聞いたわん", "score": 1, "next": null, "keywords": ["Amazon Fire HD 8 タブレット 動画 Prime Video コスパ 軽量"] }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "iPad mini、ストレージはどのくらいが必要だわん？",
+      "options": [
+        { "label": "128GB！動画や写真をたっぷり保存したいわん", "score": 1, "next": null, "keywords": ["iPad mini 第7世代 128GB Wi-Fi 動画 コンパクト Apple"] },
+        { "label": "256GBで余裕を持ちたいわん", "score": 2, "next": null, "keywords": ["iPad mini 第7世代 256GB Wi-Fi Apple Pencil対応"] },
+        { "label": "512GB！外出先でもたくさん使いたいわん（Cellular）", "score": 0, "next": null, "keywords": ["iPad mini 第7世代 512GB Cellular SIM 外出先 Apple"] }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "10〜11インチ動画タブレット！iPadとAndroid、どちらが好みだわん？",
+      "options": [
+        { "label": "iPad（第10世代・Air）でApple品質を楽しみたいわん", "score": 2, "next": 16 },
+        { "label": "コスパのいいAndroid 10インチタブレットがいいわん", "score": 1, "next": null, "keywords": ["Androidタブレット 10インチ 動画 コスパ Lenovo Tab M10 Samsung Galaxy Tab A9"] },
+        { "label": "Amazon Fire HD 10！Primeビデオを大画面で見たいわん", "score": 0, "next": null, "keywords": ["Amazon Fire HD 10 タブレット 動画 Prime Video 大画面 コスパ"] }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "iPad 10〜11インチ動画用！どのモデルが合いそうだわん？",
+      "options": [
+        { "label": "iPad（第10世代・10.9インチ）！コスパのいい定番だわん", "score": 1, "next": 17 },
+        { "label": "iPad Air（11インチ）！より高性能で鮮やかな画面がいいわん", "score": 2, "next": null, "keywords": ["iPad Air 11インチ M2 Wi-Fi 動画 Liquid Retina 高精細 Apple"] },
+        { "label": "iPad Air（13インチ）！最大画面でコンテンツを楽しみたいわん", "score": 0, "next": 18 }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "iPad第10世代！ストレージ容量はどれがいいわん？",
+      "options": [
+        { "label": "64GB！動画はストリーミングメインなので最小限でいいわん", "score": 0, "next": null, "keywords": ["iPad 第10世代 64GB Wi-Fi 動画視聴 ストリーミング Apple"] },
+        { "label": "256GB！ダウンロードしてオフラインでも見たいわん", "score": 1, "next": null, "keywords": ["iPad 第10世代 256GB Wi-Fi 動画 オフライン Apple"] },
+        { "label": "Cellular！外出先でも4G/5Gで動画を楽しみたいわん", "score": 2, "next": null, "keywords": ["iPad 第10世代 Cellular SIM 外出先 動画 5G Apple"] }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "大画面12インチ以上！iPadとAndroid、どちらがいいわん？",
+      "options": [
+        { "label": "iPad Pro（13インチ）！最高品質の大画面だわん", "score": 2, "next": 19 },
+        { "label": "iPad Air（13インチ）！Proより手頃に大画面を楽しみたいわん", "score": 1, "next": null, "keywords": ["iPad Air 13インチ M2 Wi-Fi 大画面 動画 Liquid Retina Apple"] },
+        { "label": "Android 12インチタブレット！コスパで選ぶわん", "score": 0, "next": null, "keywords": ["Androidタブレット 12インチ 大画面 動画 Samsung Galaxy Tab S9+ Lenovo"] }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "iPad Pro 13インチ！M4チップの最高性能、予算は大丈夫だわん？",
+      "options": [
+        { "label": "予算OK！最高のOLEDディスプレイで動画を楽しみたいわん", "score": 2, "next": null, "keywords": ["iPad Pro 13インチ M4 OLED Wi-Fi 動画 最高品質 Apple 2024"] },
+        { "label": "Wi-Fiだけで十分！Cellular不要でコストを抑えたいわん", "score": 1, "next": null, "keywords": ["iPad Pro 13インチ M4 Wi-Fi 256GB 動画 Apple 2024"] },
+        { "label": "Cellularも！外出先でも最高の動画体験がしたいわん", "score": 0, "next": null, "keywords": ["iPad Pro 13インチ M4 Cellular 5G 外出先 Apple 2024"] }
+      ]
+    },
+
+    {
+      "id": 20,
+      "text": "仕事・勉強・お絵描き用！どのスマホエコシステムを使っているわん？",
+      "options": [
+        { "label": "iPhoneユーザー！iPadでAppleエコシステムを使いたいわん", "score": 2, "next": 21 },
+        { "label": "AndroidユーザーでGalaxy Tabに興味があるわん", "score": 1, "next": 27 },
+        { "label": "エコシステムにこだわらず最高のタブレットが欲しいわん", "score": 0, "next": 21 }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "iPad仕事・勉強用！どのiPadが合いそうだわん？",
+      "options": [
+        { "label": "iPad Pro！最高性能でプロ用途を極めたいわん", "score": 2, "next": 22 },
+        { "label": "iPad Air！ProとiPadの中間、バランス型がいいわん", "score": 1, "next": 24 },
+        { "label": "iPad（無印）！コスパよく仕事・勉強に使いたいわん", "score": 0, "next": 26 }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "iPad Pro！11インチと13インチ、サイズはどちらがいいわん？",
+      "options": [
+        { "label": "11インチ！持ち運びやすいサイズで仕事したいわん", "score": 1, "next": 23 },
+        { "label": "13インチ！大画面で作業効率を最大化したいわん", "score": 2, "next": null, "keywords": ["iPad Pro 13インチ M4 仕事 Apple Pencil Pro Magic Keyboard OLED"] },
+        { "label": "どちらでもOK！機能優先で選ぶわん", "score": 0, "next": 23 }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "iPad Pro 11インチ！Apple Pencil Proも一緒に使うわん？",
+      "options": [
+        { "label": "Apple Pencil Pro＋Magic Keyboardのフルセットが欲しいわん", "score": 2, "next": null, "keywords": ["iPad Pro 11インチ M4 Apple Pencil Pro Magic Keyboard セット 仕事 プロ"] },
+        { "label": "まずはiPad Proだけ！周辺機器は後で買うわん", "score": 0, "next": null, "keywords": ["iPad Pro 11インチ M4 Wi-Fi 256GB 仕事 高性能 Apple 2024"] },
+        { "label": "Pencilだけあればいい！キーボードはBluetoothを使うわん", "score": 1, "next": null, "keywords": ["iPad Pro 11インチ M4 Apple Pencil Pro お絵描き ノート 手書き"] }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "iPad Air仕事・勉強用！11インチと13インチ、どちらがいいわん？",
+      "options": [
+        { "label": "11インチ！軽くて持ち運びやすいのが好きだわん", "score": 1, "next": 25 },
+        { "label": "13インチ！家や職場で使うから大きい方がいいわん", "score": 2, "next": null, "keywords": ["iPad Air 13インチ M2 仕事 勉強 Apple Pencil Magic Keyboard Wi-Fi"] },
+        { "label": "どちらでもOK！価格で決めるわん", "score": 0, "next": 25 }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "iPad Air 11インチ！Apple Pencilを使うわん？",
+      "options": [
+        { "label": "Apple Pencil Proで手書きノートを取りたいわん", "score": 2, "next": null, "keywords": ["iPad Air 11インチ M2 Apple Pencil Pro 手書き ノート 勉強 お絵描き"] },
+        { "label": "キーボードを使って文字入力がメインだわん", "score": 1, "next": null, "keywords": ["iPad Air 11インチ M2 Magic Keyboard 仕事 文字入力 タイピング"] },
+        { "label": "ペンもキーボードも両方使いたいわん！", "score": 0, "next": null, "keywords": ["iPad Air 11インチ M2 Apple Pencil Magic Keyboard 両方 勉強 仕事 全部入り"] }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "iPad無印！コスパ重視で仕事・勉強に使いたいわん。Apple Pencilはどちらだわん？",
+      "options": [
+        { "label": "Apple Pencil（第1世代）で手書きメモがしたいわん", "score": 1, "next": null, "keywords": ["iPad 第10世代 Apple Pencil 第1世代 手書き メモ 勉強 セット"] },
+        { "label": "まずはiPadだけ！Pencilは後から考えるわん", "score": 0, "next": null, "keywords": ["iPad 第10世代 Wi-Fi 64GB 勉強 仕事 コスパ Apple"] },
+        { "label": "キーボードを繋いでノートPC的に使いたいわん", "score": 2, "next": null, "keywords": ["iPad 第10世代 Magic Keyboard Folio 仕事 キーボード 勉強 Apple"] }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Galaxy Tab仕事用！どのシリーズを狙っているわん？",
+      "options": [
+        { "label": "Galaxy Tab S9 FE！コスパのいいシリーズが欲しいわん", "score": 0, "next": null, "keywords": ["Samsung Galaxy Tab S9 FE Wi-Fi 仕事 勉強 Sペン付属 Android"] },
+        { "label": "Galaxy Tab S9！バランス型のミドルハイが欲しいわん", "score": 1, "next": 28 },
+        { "label": "Galaxy Tab S9 Ultra！大画面12.4インチで最高の生産性がいいわん", "score": 2, "next": 29 }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Galaxy Tab S9！Sペンでお絵描き・手書きは使うわん？",
+      "options": [
+        { "label": "Sペンで積極的にお絵描きや手書き入力をするわん！", "score": 2, "next": null, "keywords": ["Samsung Galaxy Tab S9 Sペン 手書き イラスト お絵描き 仕事 Android"] },
+        { "label": "メモ程度にはSペンを使うかもしれないわん", "score": 1, "next": null, "keywords": ["Samsung Galaxy Tab S9 Wi-Fi 仕事 勉強 Sペン Android キーボード"] },
+        { "label": "Sペンはほぼ使わないわん、ディスプレイ品質を重視するわん", "score": 0, "next": null, "keywords": ["Samsung Galaxy Tab S9 Wi-Fi AMOLED 仕事 高精細 動画 Android"] }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Galaxy Tab S9 Ultra！大画面で何をメインにするわん？",
+      "options": [
+        { "label": "ビジネス！Sペン＋キーボードでPCを完全代替したいわん", "score": 2, "next": null, "keywords": ["Samsung Galaxy Tab S9 Ultra DeX Sペン キーボード ビジネス PC代替 仕事"] },
+        { "label": "クリエイター！大画面でイラスト・デザイン作業をしたいわん", "score": 1, "next": null, "keywords": ["Samsung Galaxy Tab S9 Ultra Sペン イラスト デザイン クリエイター お絵描き"] },
+        { "label": "エンタメ＋仕事！動画も仕事も両方楽しみたいわん", "score": 0, "next": null, "keywords": ["Samsung Galaxy Tab S9 Ultra AMOLED 大画面 動画 仕事 マルチ用途"] }
+      ]
+    },
+
+    {
+      "id": 30,
+      "text": "電子書籍読書用！どんな本をメインに読むわん？",
+      "options": [
+        { "label": "小説・ビジネス書などのテキストメインで読むわん", "score": 1, "next": 31 },
+        { "label": "漫画・雑誌・写真集などカラーコンテンツを楽しむわん", "score": 2, "next": 35 },
+        { "label": "テキストも漫画も両方読むわん！", "score": 0, "next": 33 }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "テキスト読書！目の疲れにくさを重視するわん？",
+      "options": [
+        { "label": "長時間読んでも目が疲れにくいE-Inkディスプレイが欲しいわん", "score": 2, "next": 32 },
+        { "label": "iPadやタブレットのような液晶でOK、動画も見たいわん", "score": 0, "next": 33 },
+        { "label": "ブルーライトカット機能があれば液晶でもいいわん", "score": 1, "next": 34 }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "E-Ink電子書籍リーダー！Kindleのどのグレードが気になるわん？",
+      "options": [
+        { "label": "Kindle（無印）！コスパよく始めたいわん", "score": 0, "next": null, "keywords": ["Amazon Kindle 第11世代 電子書籍リーダー 16GB 広告あり E-Ink"] },
+        { "label": "Kindle Paperwhite！防水＋高解像度がいいわん", "score": 1, "next": null, "keywords": ["Amazon Kindle Paperwhite 第12世代 防水 高解像度 E-Ink 300ppi"] },
+        { "label": "Kindle Oasis！プレミアムな読書体験が欲しいわん", "score": 2, "next": null, "keywords": ["Amazon Kindle Oasis 防水 E-Ink 高解像度 ページめくりボタン プレミアム"] }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "テキスト＋漫画両対応タブレット！iPadとAndroidどちらを選ぶわん？",
+      "options": [
+        { "label": "iPad mini！軽くて片手で持ちやすいコンパクトがいいわん", "score": 2, "next": null, "keywords": ["iPad mini 第7世代 電子書籍 漫画 小説 コンパクト Apple"] },
+        { "label": "Amazon Fire HD 10！Kindleと相性抜群のコスパ最高だわん", "score": 1, "next": null, "keywords": ["Amazon Fire HD 10 電子書籍 漫画 Kindle 動画 コスパ"] },
+        { "label": "Androidタブレット！コスパよく電子書籍を楽しみたいわん", "score": 0, "next": null, "keywords": ["Android タブレット 電子書籍 漫画 コスパ Lenovo Tab M10 Amazon Fire"] }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "液晶タブレットで電子書籍！防水は必要だわん？（お風呂で読みたいわん？）",
+      "options": [
+        { "label": "お風呂読書！防水対応が欲しいわん", "score": 2, "next": null, "keywords": ["タブレット 防水 電子書籍 お風呂 Kindle Fire HD Waterproof Amazon"] },
+        { "label": "お風呂では読まないわん。防水は不要だわん", "score": 0, "next": null, "keywords": ["Kindle Paperwhite 電子書籍 タブレット 読書 コスパ"] },
+        { "label": "防水ケースに入れれば大丈夫だわん", "score": 1, "next": null, "keywords": ["タブレット 電子書籍 防水ケース Amazon Fire iPad 汎用"] }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "カラーコンテンツ読書！漫画・雑誌の色鮮やかさを重視するわん？",
+      "options": [
+        { "label": "漫画のカラーがとにかく綺麗に見えるのがいいわん！", "score": 2, "next": 36 },
+        { "label": "雑誌・写真集をA4近い大画面で楽しみたいわん", "score": 1, "next": null, "keywords": ["タブレット 大画面 12インチ 雑誌 写真集 カラー Samsung Galaxy Tab S9+ iPad Air 13"] },
+        { "label": "Kindle Colorsoft！カラーE-Inkで漫画をやさしい目で楽しみたいわん", "score": 0, "next": null, "keywords": ["Kindle Colorsoft カラー E-Ink 電子書籍 漫画 目に優しい Amazon"] }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "漫画向けカラータブレット！どのサイズが読みやすいわん？",
+      "options": [
+        { "label": "8インチ前後！片手で持ちながら漫画を読みたいわん", "score": 1, "next": null, "keywords": ["タブレット 8インチ 漫画 カラー iPad mini Amazon Fire HD 8 読書"] },
+        { "label": "10〜11インチ！単行本サイズで読みたいわん", "score": 2, "next": null, "keywords": ["タブレット 10インチ 漫画 カラー Amazon Fire HD 10 iPad 第10世代 コスパ"] },
+        { "label": "13インチ以上！雑誌のようなリアルサイズで読みたいわん", "score": 0, "next": null, "keywords": ["タブレット 13インチ 漫画 雑誌 大画面 Samsung Galaxy Tab S9 Ultra iPad Pro"] }
+      ]
+    },
+
+    {
+      "id": 37,
+      "text": "Androidタブレット！どのメーカーに興味があるわん？",
+      "options": [
+        { "label": "Samsung Galaxy Tab！信頼の定番ブランドだわん", "score": 2, "next": 38 },
+        { "label": "Lenovo Tab！コスパのいいタブレットが欲しいわん", "score": 1, "next": 39 },
+        { "label": "Amazon Fire！とにかく安くエンタメを楽しみたいわん", "score": 0, "next": 40 }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "Samsung Galaxy Tab！用途はエンタメ？仕事・勉強？",
+      "options": [
+        { "label": "動画・ゲームのエンタメメインだわん", "score": 0, "next": null, "keywords": ["Samsung Galaxy Tab S9 FE Wi-Fi エンタメ 動画 ゲーム AMOLED Android"] },
+        { "label": "仕事・勉強！Sペンでノートを取りたいわん", "score": 2, "next": 27 },
+        { "label": "両方！どちらにも使える万能タブレットが欲しいわん", "score": 1, "next": null, "keywords": ["Samsung Galaxy Tab S9 Wi-Fi 万能 動画 仕事 Sペン Android AMOLED"] }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "Lenovo Tab！どのくらいの予算で考えているわん？",
+      "options": [
+        { "label": "1〜2万円のコスパ重視！とにかく安いのでいいわん", "score": 0, "next": null, "keywords": ["Lenovo Tab M10 Android タブレット コスパ 安い 動画 Wi-Fi"] },
+        { "label": "3〜4万円！少し高くても品質のいいのが欲しいわん", "score": 1, "next": null, "keywords": ["Lenovo Tab P11 Pro Android タブレット OLED 動画 仕事 Wi-Fi"] },
+        { "label": "5万円以上！ハイエンドLenovoを試したいわん", "score": 2, "next": null, "keywords": ["Lenovo Tab Extreme Android タブレット 14.5インチ ハイエンド 仕事 動画"] }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "Amazon Fire！どのサイズが欲しいわん？",
+      "options": [
+        { "label": "Fire HD 8！コンパクトで持ち歩きやすいのがいいわん", "score": 0, "next": null, "keywords": ["Amazon Fire HD 8 タブレット コンパクト 動画 Prime Video 安い コスパ"] },
+        { "label": "Fire HD 10！大画面でPrimeビデオを楽しみたいわん", "score": 1, "next": null, "keywords": ["Amazon Fire HD 10 大画面 動画 Prime Video 電子書籍 コスパ Alexa"] },
+        { "label": "Fire Max 11！一番大きいAmazonタブレットが欲しいわん！", "score": 2, "next": null, "keywords": ["Amazon Fire Max 11 最大画面 仕事 動画 USB-C タブレット キーボード"] }
+      ]
+    },
+
+    {
+      "id": 41,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+
+    {
+      "id": 45,
+      "text": "音質重視タブレット！スピーカーの方向性はどちらだわん？",
+      "options": [
+        { "label": "重低音！迫力のバスがある映画向けサウンドがいいわん", "score": 2, "next": 46 },
+        { "label": "クリアで透明感のある音楽向けサウンドがいいわん", "score": 1, "next": 47 },
+        { "label": "スピーカー数が多い！4スピーカー以上のを欲しいわん", "score": 0, "next": 48 }
+      ]
+    },
+    {
+      "id": 46,
+      "text": "重低音・映画向け！どのタブレットが気になるわん？",
+      "options": [
+        { "label": "iPad Pro！Dolby Atmosに対応した最高品質のスピーカーだわん", "score": 2, "next": null, "keywords": ["iPad Pro M4 Dolby Atmos スピーカー 映画 重低音 音質 4スピーカー Apple"] },
+        { "label": "Samsung Galaxy Tab S9！AMOLEDと音質の両立を求めるわん", "score": 1, "next": null, "keywords": ["Samsung Galaxy Tab S9 音質 スピーカー Dolby Atmos 映画 動画 Android"] },
+        { "label": "Lenovo Tab P11 Pro！コスパよくOLED＋音質がいいわん", "score": 0, "next": null, "keywords": ["Lenovo Tab P11 Pro OLED スピーカー 音質 映画 コスパ Dolby Atmos Android"] }
+      ]
+    },
+    {
+      "id": 47,
+      "text": "クリアな音・音楽向け！ハイレゾ対応はこだわるわん？",
+      "options": [
+        { "label": "ハイレゾ対応！イヤホンでも高音質を楽しみたいわん", "score": 2, "next": null, "keywords": ["タブレット ハイレゾ 対応 USB-C イヤホン 音楽 Samsung Galaxy Tab S9 iPad"] },
+        { "label": "Bluetoothで高音質コーデック（aptX・LDAC）対応がいいわん", "score": 1, "next": null, "keywords": ["タブレット LDAC aptX Bluetooth 高音質 Android Samsung Galaxy Tab S9"] },
+        { "label": "スピーカーの音質だけ求めて、イヤホンは別でいいわん", "score": 0, "next": null, "keywords": ["タブレット スピーカー 音質 クリア 高音質 Dolby Atmos iPad Galaxy Tab"] }
+      ]
+    },
+    {
+      "id": 48,
+      "text": "4スピーカー以上搭載タブレット！iPad ProとGalaxy Tabどちらがいいわん？",
+      "options": [
+        { "label": "iPad Pro！4スピーカー＋Dolby Atomsの最高峰だわん", "score": 2, "next": null, "keywords": ["iPad Pro M4 4スピーカー Dolby Atmos 最高音質 映画 動画 Apple"] },
+        { "label": "Galaxy Tab S9 Ultra！大画面＋Dolby Atmosで没入したいわん", "score": 1, "next": null, "keywords": ["Samsung Galaxy Tab S9 Ultra 4スピーカー Dolby Atmos 大画面 音質 映画"] },
+        { "label": "コスパのいい4スピーカータブレットが欲しいわん", "score": 0, "next": null, "keywords": ["タブレット 4スピーカー コスパ 音質 Lenovo Xiaomi Amazon Fire Max 11"] }
+      ]
+    },
+
+    {
+      "id": 49,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+    {
+      "id": 50,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    }
+  ]
+}

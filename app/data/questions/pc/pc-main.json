@@ -1,0 +1,637 @@
+{
+  "category": "pc_main",
+  "max_questions": 40,
+  "start_id": 1,
+  "questions": [
+    {
+      "id": 1,
+      "text": "まずは形だわん！持ち運びたい（ノートPC）ですか？それとも据え置き（デスクトップ）がいいですか？",
+      "options": [
+        { "label": "外でも使いたい（ノート）", "score": 1, "next": 2 },
+        { "label": "家でじっくり（デスクトップ）", "score": 2, "next": 2 },
+        { "label": "どちらでもいいわん", "score": 0, "next": 2 }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "一番の目的は何ですわん？これで進む道が決まりますわん！",
+      "options": [
+        { "label": "仕事・勉強・事務だわん", "score": 1, "target": "work", "next": 11 },
+        { "label": "動画編集・3D制作だわん", "score": 2, "target": "creative", "next": 41 },
+        { "label": "ガチのゲームだわん！", "score": 2, "target": "gaming", "next": 61 }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "画面の大きさはどのくらいがいいですわん？",
+      "options": [
+        { "label": "大きくて見やすいのがいい！", "score": 2, "next": 4 },
+        { "label": "標準サイズがいいわん", "score": 1, "next": 4 },
+        { "label": "小さくて軽いのがいいわん", "score": 0, "next": 4 }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "予算は10万円を超えても大丈夫ですわん？",
+      "options": [
+        { "label": "20万以上でも出すわん！", "score": 2, "next": 5 },
+        { "label": "10万〜15万くらいだわん", "score": 1, "next": 5 },
+        { "label": "10万以下に抑えたいわん", "score": 0, "next": 5 }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "OS（Windows/Mac）にこだわりはあるわん？",
+      "options": [
+        { "label": "絶対Macがいいわん！", "score": 2, "next": 6 },
+        { "label": "Windowsが使いやすいわん", "score": 0, "next": 6 },
+        { "label": "どちらでもいいわん", "score": 1, "next": 6 }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "保証・修理サポートの充実度は重視するわん？",
+      "options": [
+        { "label": "長期保証と電話サポートは必須！", "score": 2, "next": 7 },
+        { "label": "標準の1年保証で十分わん", "score": 1, "next": 7 },
+        { "label": "安ければサポートは薄くてもOKわん", "score": 0, "next": 7 }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "本体のデザイン・外観にこだわるわん？",
+      "options": [
+        { "label": "スタイリッシュなデザインは譲れない！", "score": 2, "next": 8 },
+        { "label": "機能優先でデザインはほどほどでOK", "score": 1, "next": 8 },
+        { "label": "全く気にしないわん", "score": 0, "next": 8 }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "購入後に自分でメモリやSSDを増設・交換したいわん？",
+      "options": [
+        { "label": "後からカスタマイズして性能アップしたい！", "score": 2, "next": 9 },
+        { "label": "最初から理想のスペックで購入したい", "score": 1, "next": 9 },
+        { "label": "改造は全くしないわん", "score": 0, "next": 9 }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "国産メーカー（Panasonic / NEC / Fujitsu など）のほうが安心わん？",
+      "options": [
+        { "label": "品質管理と修理体制が安心だから国産がいい！", "score": 2, "next": 10 },
+        { "label": "海外メーカーでも品質が良ければ気にしない", "score": 1, "next": 10 },
+        { "label": "全くこだわらないわん", "score": 0, "next": 10 }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "最後に！総合的に一番大事なポイントを教えてわん！",
+      "options": [
+        { "label": "とにかく最高性能！コストは気にしないわん", "score": 2, "next": null, "keywords": ["ハイエンド ノートPC", "高性能 PC"] },
+        { "label": "コスパ最強の一台が欲しいわん", "score": 1, "next": null, "keywords": ["コスパ ノートPC", "おすすめ PC 2024"] },
+        { "label": "シンプルで長く使える信頼性重視わん", "score": 0, "next": null, "keywords": ["ビジネス ノートPC", "長持ち PC 堅牢"] }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "資料作成やExcelがメインだわん？",
+      "options": [
+        { "label": "事務作業がメインだわん", "score": 1, "next": 12 },
+        { "label": "Web会議やプレゼンも多いわん", "score": 2, "next": 12 },
+        { "label": "たまにネット見る程度だわん", "score": 0, "next": 12 }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "軽さは正義！1kgを切るような超軽量モデルがいいわん？",
+      "options": [
+        { "label": "指一本で持てる軽さがいい！", "score": 2, "next": 13 },
+        { "label": "そこそこでいいわん", "score": 1, "next": 13 },
+        { "label": "重さは気にしないわん", "score": 0, "next": 13 }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "バッテリーは1日中（10時間以上）持ってほしいわん？",
+      "options": [
+        { "label": "ACアダプタを持ち歩きたくない！", "score": 2, "next": 14 },
+        { "label": "数時間持てばいいわん", "score": 1, "next": 14 },
+        { "label": "電源繋ぎっぱなしだわん", "score": 0, "next": 14 }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "CPUのグレードはどのくらいが必要わん？",
+      "options": [
+        { "label": "Core i9 / Ryzen 9 の最上位が欲しい！", "score": 2, "next": 15 },
+        { "label": "Core i7 / Ryzen 7 で十分わん", "score": 1, "next": 15 },
+        { "label": "Core i5 / Ryzen 5 でコスパ重視わん", "score": 0, "next": 15 }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "メモリ（RAM）は16GB以上欲しいわん？",
+      "options": [
+        { "label": "32GB モリモリにしたいわん！", "score": 2, "next": 16 },
+        { "label": "16GB あれば十分わん", "score": 1, "next": 16 },
+        { "label": "8GB で安く済ませたいわん", "score": 0, "next": 16 }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "SSD の容量は 512GB 以上が必要わん？",
+      "options": [
+        { "label": "1TB 以上の大容量 SSD が欲しいわん！", "score": 2, "next": 17 },
+        { "label": "512GB あれば十分わん", "score": 1, "next": 17 },
+        { "label": "256GB で安く抑えたいわん", "score": 0, "next": 17 }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "外付けディスプレイに繋いで作業するわん？",
+      "options": [
+        { "label": "デュアルモニターで広大な作業環境がいい！", "score": 2, "next": 18 },
+        { "label": "たまに外部モニターにも繋ぐわん", "score": 1, "next": 18 },
+        { "label": "ノート PC 画面だけで十分わん", "score": 0, "next": 18 }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Web 会議（Zoom / Teams）を頻繁に使うわん？",
+      "options": [
+        { "label": "毎日複数回の Web 会議がある！", "score": 2, "next": 19 },
+        { "label": "週に数回程度わん", "score": 1, "next": 19 },
+        { "label": "ほとんどしないわん", "score": 0, "next": 19 }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "セキュリティは顔認証・指紋認証で素早くサインインしたいわん？",
+      "options": [
+        { "label": "生体認証で瞬時にログインしたい！", "score": 2, "next": 20 },
+        { "label": "どちらか一方あれば十分わん", "score": 1, "next": 20 },
+        { "label": "パスワードで全然 OK わん", "score": 0, "next": 20 }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Microsoft Office（Word / Excel / PowerPoint）は必要わん？",
+      "options": [
+        { "label": "最新の Office 付きモデルがいいわん！", "score": 2, "next": 21 },
+        { "label": "Google Workspace / LibreOffice でOKわん", "score": 1, "next": 21 },
+        { "label": "全く使わないわん", "score": 0, "next": 21 }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "外出先で SIM カード（LTE / 4G）通信したいわん？",
+      "options": [
+        { "label": "SIM 内蔵モデルがないと困る！", "score": 2, "next": 22 },
+        { "label": "スマホのテザリングで対応できるわん", "score": 1, "next": 22 },
+        { "label": "外でのネット接続は不要わん", "score": 0, "next": 22 }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "テンキー（数字専用キー）は必要わん？",
+      "options": [
+        { "label": "経理・会計処理で毎日使う！", "score": 2, "next": 23 },
+        { "label": "あると便利だけどなくてもOKわん", "score": 1, "next": 23 },
+        { "label": "コンパクトさ優先でテンキーは不要わん", "score": 0, "next": 23 }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "2in1（ノート PC がタブレットにもなる）タイプは気になるわん？",
+      "options": [
+        { "label": "タブレットとしても使いたい！", "score": 2, "next": 24 },
+        { "label": "便利そうだけどどちらでもいいわん", "score": 1, "next": 24 },
+        { "label": "普通のクラムシェルノートで OK わん", "score": 0, "next": 24 }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "タッチスクリーンは欲しいわん？",
+      "options": [
+        { "label": "直感的にタッチ操作がしたい！", "score": 2, "next": 25 },
+        { "label": "あれば嬉しいけど必須ではないわん", "score": 1, "next": 25 },
+        { "label": "マウス・トラックパッドで十分わん", "score": 0, "next": 25 }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "キーボードのバックライトは必要わん？",
+      "options": [
+        { "label": "薄暗い場所でも快適に打ちたい！", "score": 2, "next": 26 },
+        { "label": "あれば嬉しいくらいかわん", "score": 1, "next": 26 },
+        { "label": "全く気にしないわん", "score": 0, "next": 26 }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "USB-C / Thunderbolt 端子で充電できるといいわん？",
+      "options": [
+        { "label": "モバイルバッテリーからも充電したい！", "score": 2, "next": 27 },
+        { "label": "あればラッキーくらいわん", "score": 1, "next": 27 },
+        { "label": "専用 AC アダプタで全然 OK わん", "score": 0, "next": 27 }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "HDMI 出力端子が本体に直接あるといいわん？",
+      "options": [
+        { "label": "会議室のモニターに直接繋ぎたい！", "score": 2, "next": 28 },
+        { "label": "変換アダプタを持ち歩けばいいわん", "score": 1, "next": 28 },
+        { "label": "外部モニターには繋がないわん", "score": 0, "next": 28 }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "本体はアルミ・マグネシウム合金など金属製ボディがいいわん？",
+      "options": [
+        { "label": "高品質感のある金属ボディがいい！", "score": 2, "next": 29 },
+        { "label": "軽量なら素材は問わないわん", "score": 1, "next": 29 },
+        { "label": "プラスチックでも安くて軽ければOKわん", "score": 0, "next": 29 }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "防水・防滴（コーヒーをこぼしても平気）性能は必要わん？",
+      "options": [
+        { "label": "少しの水濡れでも故障するの嫌！", "score": 2, "next": 30 },
+        { "label": "あれば安心だけど必須ではないわん", "score": 1, "next": 30 },
+        { "label": "特にこだわりはないわん", "score": 0, "next": 30 }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "ペン（スタイラス）入力はしたいわん？",
+      "options": [
+        { "label": "手書きメモやスケッチをよく描く！", "score": 2, "next": 31 },
+        { "label": "たまにペンで書けたら便利かもわん", "score": 1, "next": 31 },
+        { "label": "キーボードだけで全部やるわん", "score": 0, "next": 31 }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "SD カードスロットはあったほうがいいわん？",
+      "options": [
+        { "label": "カメラやドラレコのデータを取り込む！", "score": 2, "next": 32 },
+        { "label": "変換アダプタで対応できるわん", "score": 1, "next": 32 },
+        { "label": "全く使わないわん", "score": 0, "next": 32 }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "光学ドライブ（CD / DVD）を使う機会があるわん？",
+      "options": [
+        { "label": "研修 DVD や音楽 CD をよく使うわん！", "score": 2, "next": 33 },
+        { "label": "外付けドライブで対応できるわん", "score": 1, "next": 33 },
+        { "label": "光学メディアは全く使わないわん", "score": 0, "next": 33 }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "画面の解像度は Full HD（1920×1080）以上が欲しいわん？",
+      "options": [
+        { "label": "4K 表示で文字も写真もクッキリ見たい！", "score": 2, "next": 34 },
+        { "label": "FHD（フルHD）で十分わん", "score": 1, "next": 34 },
+        { "label": "なんでも見えればいいわん", "score": 0, "next": 34 }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "画面は反射しにくい非光沢（アンチグレア）がいいわん？",
+      "options": [
+        { "label": "窓や照明の映り込みが大嫌い！", "score": 2, "next": 35 },
+        { "label": "どちらでもいいわん", "score": 1, "next": 35 },
+        { "label": "発色の良い光沢液晶の方が好きわん", "score": 0, "next": 35 }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "ThinkPad / Let's Note などの「定番ビジネスモデル」は気になるわん？",
+      "options": [
+        { "label": "信頼と実績の定番モデルが安心！", "score": 2, "next": 36 },
+        { "label": "DELL / HP などコスパ重視でもOKわん", "score": 1, "next": 36 },
+        { "label": "Surface / Mac などブランド感も重視わん", "score": 0, "next": 36 }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "軍用規格（MIL-STD-810）準拠の耐衝撃・耐振動性は必要わん？",
+      "options": [
+        { "label": "現場や外回りで使うから頑丈さは必須！", "score": 2, "next": 37 },
+        { "label": "普通に扱えば問題ないわん", "score": 1, "next": 37 },
+        { "label": "家や職場だけで使うから不要わん", "score": 0, "next": 37 }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "Thunderbolt 4 / USB4 の高速ポートは必要わん？",
+      "options": [
+        { "label": "外付け SSD や ドック接続で高速転送したい！", "score": 2, "next": 38 },
+        { "label": "あれば便利だけどなくてもOKわん", "score": 1, "next": 38 },
+        { "label": "普通の USB-A / USB-C で十分わん", "score": 0, "next": 38 }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "スピーカーの音質は仕事用途でも重視するわん？",
+      "options": [
+        { "label": "Web 会議や動画視聴でクリアな音が欲しい！", "score": 2, "next": 39 },
+        { "label": "ヘッドセットを使うから本体スピーカーは不要わん", "score": 0, "next": 39 },
+        { "label": "あると嬉しい程度わん", "score": 1, "next": 39 }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "CPU に内蔵 GPU（オンボードグラフィックス）で十分わん？",
+      "options": [
+        { "label": "事務作業だけなら内蔵 GPU で全然 OK わん", "score": 0, "next": 40 },
+        { "label": "軽い動画編集もするから外部 GPU が欲しいわん", "score": 2, "next": 40 },
+        { "label": "省電力優先でどちらでもいいわん", "score": 1, "next": 40 }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "総合的に仕事用 PC で最も重視することはわん？",
+      "options": [
+        { "label": "軽さとバッテリー持ちの快適携帯性！", "score": 2, "next": 3 },
+        { "label": "処理速度と安定性のパフォーマンス！", "score": 1, "next": 3 },
+        { "label": "価格と品質のコスパ！", "score": 0, "next": 3 }
+      ]
+    },
+    {
+      "id": 41,
+      "text": "動画編集は 4K などの重い素材も扱いますわん？",
+      "options": [
+        { "label": "4K をサクサク編集したい！", "score": 2, "next": 42 },
+        { "label": "フルHD の YouTube 編集だわん", "score": 1, "next": 42 },
+        { "label": "簡単なカット編集程度だわん", "score": 0, "next": 42 }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "画面の色味の正確さ（色域）は気にするわん？",
+      "options": [
+        { "label": "プロ級の正確さが欲しいわん", "score": 2, "next": 43 },
+        { "label": "綺麗ならOKだわん", "score": 1, "next": 43 },
+        { "label": "外部モニター使うからいいわん", "score": 0, "next": 43 }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "メモリ（RAM）は 32GB 以上積んでおきたいわん？",
+      "options": [
+        { "label": "将来を考えてモリモリにしたい！", "score": 2, "next": 44 },
+        { "label": "16GB あれば十分だわん", "score": 1, "next": 44 },
+        { "label": "8GB で安く済ませたいわん", "score": 0, "next": 44 }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "外部 GPU（NVIDIA RTX / AMD RX）搭載モデルが必要わん？",
+      "options": [
+        { "label": "本格 3D レンダリングに外部 GPU は必須！", "score": 2, "next": 45 },
+        { "label": "After Effects や軽い 3D に使うくらいわん", "score": 1, "next": 45 },
+        { "label": "2D 画像編集メインだから内蔵 GPU で十分わん", "score": 0, "next": 45 }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "SSD ストレージは 1TB 以上の大容量が必要わん？",
+      "options": [
+        { "label": "4K 素材や RAW データが多いから 2TB 以上！", "score": 2, "next": 46 },
+        { "label": "1TB あれば管理できるわん", "score": 1, "next": 46 },
+        { "label": "外付け SSD をメインにするから 512GB でOKわん", "score": 0, "next": 46 }
+      ]
+    },
+    {
+      "id": 46,
+      "text": "Thunderbolt 4 ポートは必須わん？",
+      "options": [
+        { "label": "外付け SSD や外部 GPU 接続で絶対必要！", "score": 2, "next": 47 },
+        { "label": "あれば便利だけどなくてもOKわん", "score": 1, "next": 47 },
+        { "label": "普通の USB-C で十分わん", "score": 0, "next": 47 }
+      ]
+    },
+    {
+      "id": 47,
+      "text": "高リフレッシュレート画面（120Hz 以上）は欲しいわん？",
+      "options": [
+        { "label": "タイムライン操作がヌルヌルになる！", "score": 2, "next": 48 },
+        { "label": "60Hz で十分わん", "score": 1, "next": 48 },
+        { "label": "外部モニターを使うからどちらでもOKわん", "score": 0, "next": 48 }
+      ]
+    },
+    {
+      "id": 48,
+      "text": "広色域（DCI-P3 90% 以上カバー）の画面は必要わん？",
+      "options": [
+        { "label": "映像制作・印刷対応の色精度は命！", "score": 2, "next": 49 },
+        { "label": "キレイならある程度でいいわん", "score": 1, "next": 49 },
+        { "label": "キャリブレーション済み外部モニターを別で使うわん", "score": 0, "next": 49 }
+      ]
+    },
+    {
+      "id": 49,
+      "text": "冷却性能（排熱・ファン）は重視するわん？",
+      "options": [
+        { "label": "長時間レンダリングするので発熱が心配！", "score": 2, "next": 50 },
+        { "label": "ある程度静かに冷えてほしいわん", "score": 1, "next": 50 },
+        { "label": "短時間作業がメインだから気にしないわん", "score": 0, "next": 50 }
+      ]
+    },
+    {
+      "id": 50,
+      "text": "Adobe 製品（Photoshop / Premiere Pro）をメインで使うわん？",
+      "options": [
+        { "label": "Premiere・After Effects で動画編集するわん！", "score": 2, "next": 51 },
+        { "label": "Photoshop・Lightroom で RAW 現像するわん", "score": 1, "next": 51 },
+        { "label": "DaVinci Resolve など他ソフトを使うわん", "score": 0, "next": 51 }
+      ]
+    },
+    {
+      "id": 51,
+      "text": "3DCG ソフト（Blender / Cinema 4D / Maya）は使うわん？",
+      "options": [
+        { "label": "本格的に 3D モデリング・アニメーションをする！", "score": 2, "next": 52 },
+        { "label": "少しだけ 3D に触れる程度わん", "score": 1, "next": 52 },
+        { "label": "3D は全く使わないわん", "score": 0, "next": 52 }
+      ]
+    },
+    {
+      "id": 52,
+      "text": "音楽制作（DAW / Logic Pro / Ableton Live）もするわん？",
+      "options": [
+        { "label": "作曲・DTM を本格的にやっているわん！", "score": 2, "next": 53 },
+        { "label": "たまに録音・編集する程度わん", "score": 1, "next": 53 },
+        { "label": "音楽制作はしないわん", "score": 0, "next": 53 }
+      ]
+    },
+    {
+      "id": 53,
+      "text": "複数のアプリを同時に展開して作業することが多いわん？",
+      "options": [
+        { "label": "Premiere + After Effects + Photoshop を同時起動！", "score": 2, "next": 54 },
+        { "label": "2〜3 アプリ程度なら余裕わん", "score": 1, "next": 54 },
+        { "label": "1 つのアプリに集中して使うわん", "score": 0, "next": 54 }
+      ]
+    },
+    {
+      "id": 54,
+      "text": "液晶タブレット（Wacom Cintiq 等）との接続は必要わん？",
+      "options": [
+        { "label": "イラスト・デザインで液タブは必須！", "score": 2, "next": 55 },
+        { "label": "時々ペンタブレットで描く程度わん", "score": 1, "next": 55 },
+        { "label": "ペンデバイスは使わないわん", "score": 0, "next": 55 }
+      ]
+    },
+    {
+      "id": 55,
+      "text": "カフェや外出先でクリエイティブ作業をするわん？",
+      "options": [
+        { "label": "場所を選ばず編集・制作したい！", "score": 2, "next": 56 },
+        { "label": "たまに持ち出して作業するわん", "score": 1, "next": 56 },
+        { "label": "自宅や固定スタジオ専用わん", "score": 0, "next": 56 }
+      ]
+    },
+    {
+      "id": 56,
+      "text": "バッテリー駆動時間と処理性能、どちらを優先するわん？",
+      "options": [
+        { "label": "電源アダプタ常時でも処理速度を優先！", "score": 2, "next": 57 },
+        { "label": "バランスよく両立してほしいわん", "score": 1, "next": 57 },
+        { "label": "長時間バッテリーでどこでも使えることを優先わん", "score": 0, "next": 57 }
+      ]
+    },
+    {
+      "id": 57,
+      "text": "カメラの SD カードを本体に直接取り込みたいわん？",
+      "options": [
+        { "label": "撮影後すぐに SD カードから読み込みたい！", "score": 2, "next": 58 },
+        { "label": "アダプタがあれば対応できるわん", "score": 1, "next": 58 },
+        { "label": "SD カードは使わないわん", "score": 0, "next": 58 }
+      ]
+    },
+    {
+      "id": 58,
+      "text": "画面は 16 インチ以上の大画面がいいわん？",
+      "options": [
+        { "label": "大画面で細かい作業がしやすい！", "score": 2, "next": 59 },
+        { "label": "14〜15 インチの標準サイズでバランスOKわん", "score": 1, "next": 59 },
+        { "label": "13 インチの軽さを優先したいわん", "score": 0, "next": 59 }
+      ]
+    },
+    {
+      "id": 59,
+      "text": "Apple Silicon（M3 Pro / Max など）搭載の Mac に興味あるわん？",
+      "options": [
+        { "label": "Mac のバッテリー持ちと統合性能は魅力的！", "score": 2, "next": 60 },
+        { "label": "Windows + NVIDIA GPU の組み合わせがいいわん", "score": 1, "next": 60 },
+        { "label": "どちらでも性能が良ければOKわん", "score": 0, "next": 60 }
+      ]
+    },
+    {
+      "id": 60,
+      "text": "クリエイティブ用途で一番妥協したくないのはわん？",
+      "options": [
+        { "label": "CPU・GPU 性能（レンダリング速度）！", "score": 2, "next": 3 },
+        { "label": "画面の色精度と解像度の美しさ！", "score": 1, "next": 3 },
+        { "label": "静音性とバッテリー持ちの快適さ！", "score": 0, "next": 3 }
+      ]
+    },
+    {
+      "id": 61,
+      "text": "FPS ゲームで 240fps 以上のヌルヌル動く環境が欲しいわん？",
+      "options": [
+        { "label": "最強のスペックをくれわん！", "score": 2, "next": 62 },
+        { "label": "144fps 出れば十分だわん", "score": 1, "next": 62 },
+        { "label": "Switch より良ければいいわん", "score": 0, "next": 62 }
+      ]
+    },
+    {
+      "id": 62,
+      "text": "将来的にパーツを自分で交換（自作・増設）したいわん？",
+      "options": [
+        { "label": "改造して楽しみたいわん", "score": 2, "next": 63 },
+        { "label": "壊れるまでそのまま使うわん", "score": 0, "next": 63 },
+        { "label": "メモリ増設くらいはしたいわん", "score": 1, "next": 63 }
+      ]
+    },
+    {
+      "id": 63,
+      "text": "見た目はキラキラ光る「ゲーミング」な感じがいいわん？",
+      "options": [
+        { "label": "ド派手に光らせたい！", "score": 2, "next": 64 },
+        { "label": "光らなくていいわん", "score": 0, "next": 64 },
+        { "label": "シンプルなのがいいわん", "score": 1, "next": 64 }
+      ]
+    },
+    {
+      "id": 64,
+      "text": "ゲームはオンライン対戦（FPS / MOBA / バトロワ）が中心わん？",
+      "options": [
+        { "label": "毎日ランクマッチに勤しんでいるわん！", "score": 2, "next": 65 },
+        { "label": "たまにオンライン対戦も楽しむわん", "score": 1, "next": 65 },
+        { "label": "シングルプレイヤー・オフライン専門わん", "score": 0, "next": 65 }
+      ]
+    },
+    {
+      "id": 65,
+      "text": "144Hz 以上の高リフレッシュレートモニターは持っているわん？",
+      "options": [
+        { "label": "240Hz モニターも視野に入れているわん！", "score": 2, "next": 66 },
+        { "label": "144Hz モニターをすでに使っているわん", "score": 1, "next": 66 },
+        { "label": "普通の 60Hz モニターで十分わん", "score": 0, "next": 66 }
+      ]
+    },
+    {
+      "id": 66,
+      "text": "VR ゲーム（Meta Quest Link / SteamVR）もやってみたいわん？",
+      "options": [
+        { "label": "VR ゲームに本格参入したい！", "score": 2, "next": 67 },
+        { "label": "いつか興味はあるかもわん", "score": 1, "next": 67 },
+        { "label": "VR は全く興味なしわん", "score": 0, "next": 67 }
+      ]
+    },
+    {
+      "id": 67,
+      "text": "ゲームプレイを配信・録画したいわん？",
+      "options": [
+        { "label": "Twitch や YouTube でリアルタイム配信したい！", "score": 2, "next": 68 },
+        { "label": "クリップ動画の保存程度わん", "score": 1, "next": 68 },
+        { "label": "録画も配信も全くしないわん", "score": 0, "next": 68 }
+      ]
+    },
+    {
+      "id": 68,
+      "text": "静音性（冷却ファンの動作音）は重視するわん？",
+      "options": [
+        { "label": "深夜プレイが多いので静かなのが大事！", "score": 2, "next": 69 },
+        { "label": "ある程度静かなら十分わん", "score": 1, "next": 69 },
+        { "label": "轟音でもパワー優先！うるさくてもOKわん", "score": 0, "next": 69 }
+      ]
+    },
+    {
+      "id": 69,
+      "text": "SSD ストレージは 1TB 以上確保したいわん？",
+      "options": [
+        { "label": "ゲームが増えるから 2TB 以上は欲しいわん！", "score": 2, "next": 70 },
+        { "label": "1TB でこまめに整理するわん", "score": 1, "next": 70 },
+        { "label": "外付け SSD で容量を補うからOKわん", "score": 0, "next": 70 }
+      ]
+    },
+    {
+      "id": 70,
+      "text": "最後に！ゲーミング PC で絶対妥協したくないのはわん？",
+      "options": [
+        { "label": "最高フレームレートを叩き出す GPU 性能！", "score": 2, "next": 3 },
+        { "label": "価格を抑えた最高コスパ構成！", "score": 1, "next": 3 },
+        { "label": "デザインと RGB の存在感！", "score": 0, "next": 3 }
+      ]
+    }
+  ]
+}

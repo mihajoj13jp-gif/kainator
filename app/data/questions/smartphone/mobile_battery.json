@@ -1,0 +1,470 @@
+{
+  "category": "mobile_battery",
+  "start_id": 1,
+  "max_questions": 20,
+  "questions": [
+    {
+      "id": 1,
+      "text": "外出中の電池切れはお宝探しの敵だわん！予算はどのくらいを考えてるわん？",
+      "options": [
+        { "label": "3,000円前後の手ごろなものがいいわん", "score": 0, "next": 2, "maxPrice": 3000 },
+        { "label": "5,000円〜8,000円の安心できる定番がいいわん", "score": 1, "next": 2, "minPrice": 5000, "maxPrice": 8000 },
+        { "label": "1万円以上！超高性能なモデルが欲しいわん", "score": 2, "next": 2, "minPrice": 10000 }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "ニュースとかで見る「発火」が怖いから、安全性を一番重視したいわん？",
+      "options": [
+        { "label": "絶対に発火してほしくない！信頼の有名ブランドがいいわん", "score": 2, "next": 3 },
+        { "label": "PSEマーク（安全基準）があれば、コスパ重視でもいいわん", "score": 1, "next": 3 },
+        { "label": "安ければあまり気にしないわん", "score": 0, "next": 3 }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "「重さ」と「充電できる回数」、どっちを一番重視するわん？",
+      "options": [
+        { "label": "とにかく軽くて小さいのがいい！（スマホ1回分でOK）", "score": 0, "next": 12 },
+        { "label": "旅行でも安心な大容量がいい！（スマホ2〜3回分）", "score": 2, "next": 20 },
+        { "label": "重さと容量のバランスがいいのがいいわん", "score": 1, "next": 4 }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "充電ケーブルを「持ち歩く」のは面倒だわん？",
+      "options": [
+        { "label": "ケーブルが最初から本体に付いているタイプがいいわん", "score": 2, "next": 28 },
+        { "label": "スマホに直接グサッと刺せる超小型がいいわん", "score": 1, "next": 30 },
+        { "label": "自分の好きなケーブルを使うから別々でいいわん", "score": 0, "next": 5 }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "iPhone（マグセーフ）なら、ペタッと「磁石でくっつく」のがいいわん？",
+      "options": [
+        { "label": "磁石でくっつくワイヤレス充電がいいわん！", "score": 2, "next": 32 },
+        { "label": "普通のケーブルで繋ぐタイプがいいわん", "score": 0, "next": 6 },
+        { "label": "どちらでも大丈夫だわん", "score": 1, "next": 6 }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "「充電スピード」はどのくらい求めるわん？",
+      "options": [
+        { "label": "短時間で一気に100%にしたいわん！（急速充電）", "score": 2, "next": 35 },
+        { "label": "普通に充電できれば、そこまで急がないわん", "score": 0, "next": 7 },
+        { "label": "ノートPCも充電できるくらいのパワーが欲しいわん", "score": 1, "next": 38 }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "コンセントの「プラグ」が付いていて、そのまま壁に刺せるタイプに興味あるわん？",
+      "options": [
+        { "label": "家では充電器、外ではバッテリーになる「1台2役」がいいわん", "score": 2, "next": 41 },
+        { "label": "バッテリー単体でいいから、薄い方がいいわん", "score": 0, "next": 8 },
+        { "label": "便利そうだから試してみたいわん", "score": 1, "next": 41 }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "バッテリーの寿命を縮めない「熱くならない設計」のお宝がいいわん？",
+      "options": [
+        { "label": "温度管理がしっかりした高品質なものがいいわん", "score": 2, "next": 9 },
+        { "label": "そこまでこだわらないわん", "score": 0, "next": 9 },
+        { "label": "ある程度有名なら大丈夫だと思うわん", "score": 1, "next": 9 }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "電池の残りが「あと何％か」を数字でパッと見たいわん？",
+      "options": [
+        { "label": "液晶画面に数字が出るのがいいわん！", "score": 2, "next": 43 },
+        { "label": "ランプが光るくらいで大体わかればいいわん", "score": 0, "next": 10 },
+        { "label": "あまり気にしないわん", "score": 1, "next": 10 }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "「Anker」や「CIO」といった、有名なブランドじゃないと不安だわん？",
+      "options": [
+        { "label": "絶対に信頼できるメーカーのものがいいわん", "score": 2, "next": 45 },
+        { "label": "性能が良くて安ければ、知らないメーカーでもいいわん", "score": 0, "next": 11 },
+        { "label": "Amazonのランキングで1位ならOKだわん", "score": 1, "next": 11 }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "災害の時とかにも役立つ、超大容量（ポータブル電源）も考えてるわん？",
+      "options": [
+        { "label": "数日間の停電にも耐えられるデカいお宝が欲しいわん", "score": 2, "next": 48 },
+        { "label": "普段のカバンに入るサイズだけでいいわん", "score": 0, "next": null, "keywords": ["モバイルバッテリー コンパクト 軽量 10000mAh Anker"] },
+        { "label": "キャンプなどでも使えるサイズがいいわん", "score": 1, "next": 48 }
+      ]
+    },
+
+    {
+      "id": 12,
+      "text": "軽量・コンパクト派だわん！どのくらいの容量を想定してるわん？",
+      "options": [
+        { "label": "5000mAh以下！とにかく薄くて軽いのがいいわん", "score": 0, "next": 13 },
+        { "label": "10000mAh程度。スマホ2〜3回は充電したいわん", "score": 1, "next": 15 },
+        { "label": "20000mAhでも軽いものがあれば理想だわん", "score": 2, "next": 17 }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "超薄型モバイルバッテリー！使うスマホはiPhoneだわん？",
+      "options": [
+        { "label": "iPhoneユーザー。Lightning・USB-Cを使うわん", "score": 1, "next": 14 },
+        { "label": "AndroidでUSB-Cを使うわん", "score": 0, "next": 14 },
+        { "label": "複数機種を持っているわん", "score": 2, "next": 14 }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "超軽量！カード型や名刺サイズの超コンパクトに興味あるわん？",
+      "options": [
+        { "label": "財布に入るカード型バッテリーが欲しいわん", "score": 2, "next": null, "keywords": ["カード型 モバイルバッテリー 薄型 5000mAh Anker"] },
+        { "label": "手のひらサイズの軽量バッテリーがいいわん", "score": 1, "next": null, "keywords": ["Anker PowerCore 5000 コンパクト 軽量 モバイルバッテリー"] },
+        { "label": "スティック型でポケットに入るサイズがいいわん", "score": 0, "next": null, "keywords": ["スティック型 モバイルバッテリー 軽量 スリム USB-C"] }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "10000mAhクラス！急速充電は必要だわん？",
+      "options": [
+        { "label": "自分のスマホへの急速充電（20W以上）が必須だわん", "score": 2, "next": 16 },
+        { "label": "急速でなくてもいい。安くて大容量がいいわん", "score": 0, "next": null, "keywords": ["モバイルバッテリー 10000mAh コスパ 軽量 Anker CIO"] },
+        { "label": "スマホへ充電しながら、自分も充電（パススルー）できるといいわん", "score": 1, "next": null, "keywords": ["モバイルバッテリー 10000mAh パススルー 同時充電 Anker"] }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "急速充電10000mAh！出力は何Wくらいを求めているわん？",
+      "options": [
+        { "label": "20〜25W、iPhoneの急速充電が使えれば十分だわん", "score": 1, "next": null, "keywords": ["Anker PowerCore 10000 PD 20W モバイルバッテリー 軽量"] },
+        { "label": "30W以上！Galaxyやタブレットも急速充電したいわん", "score": 2, "next": null, "keywords": ["モバイルバッテリー 10000mAh 30W USB-C PD Anker CIO"] },
+        { "label": "45W以上！ノートPCも少し充電できるくらいのパワーがいいわん", "score": 0, "next": 38 }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "大容量でも軽量！何台を同時に充電したいわん？",
+      "options": [
+        { "label": "スマホ1台だけ、でも長時間充電したいわん", "score": 0, "next": null, "keywords": ["モバイルバッテリー 20000mAh 軽量 コンパクト Anker"] },
+        { "label": "スマホとイヤホン、2台を同時に充電したいわん", "score": 1, "next": null, "keywords": ["モバイルバッテリー 20000mAh USB-A USB-C 2ポート Anker ROMOSS"] },
+        { "label": "スマホ・タブレット・PC、3台まとめて充電したいわん！", "score": 2, "next": null, "keywords": ["モバイルバッテリー 20000mAh 3ポート USB-C PD 60W CIO"] }
+      ]
+    },
+
+    {
+      "id": 18,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+
+    {
+      "id": 20,
+      "text": "大容量バッテリー！旅行・出張での使い方を教えてわん？",
+      "options": [
+        { "label": "海外旅行！飛行機の中でもスマホ・タブレットを使いたいわん", "score": 2, "next": 21 },
+        { "label": "国内旅行・出張！2〜3日充電しなくて済むお宝が欲しいわん", "score": 1, "next": 22 },
+        { "label": "フェス・キャンプ！アウトドアで使いたいわん", "score": 0, "next": 23 }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "海外旅行でのバッテリー！飛行機内持ち込みルールを知ってるわん？（100Wh以下が目安）",
+      "options": [
+        { "label": "知ってるわん。容量制限内のモデルをちゃんと選ぶわん", "score": 2, "next": null, "keywords": ["モバイルバッテリー 20000mAh 100Wh以下 航空機内持ち込み Anker 海外旅行"] },
+        { "label": "知らなかったわん。制限内でできるだけ大容量を選びたいわん", "score": 1, "next": null, "keywords": ["モバイルバッテリー 99Wh 航空機持ち込み 海外旅行 USB-C PD"] },
+        { "label": "とにかく何台でも充電できるやつが欲しいわん！", "score": 0, "next": null, "keywords": ["モバイルバッテリー 大容量 20000mAh マルチポート 海外対応 Anker"] }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "2〜3日の旅行！ノートPCの充電も必要だわん？",
+      "options": [
+        { "label": "はい！PCも充電できる65W以上が欲しいわん", "score": 2, "next": 38 },
+        { "label": "スマホとタブレットだけでOKだわん", "score": 1, "next": null, "keywords": ["モバイルバッテリー 20000mAh 旅行 スマホ タブレット Anker PowerCore"] },
+        { "label": "スマホのみ、でもとにかくたくさん充電したいわん", "score": 0, "next": null, "keywords": ["モバイルバッテリー 30000mAh 大容量 旅行 スマホ ROMOSS"] }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "アウトドア！防水・防塵は必要だわん？",
+      "options": [
+        { "label": "雨や泥でも使えるタフな防水バッテリーが欲しいわん！", "score": 2, "next": null, "keywords": ["モバイルバッテリー 防水 防塵 アウトドア キャンプ IP67 ENERGIZER"] },
+        { "label": "多少の雨なら大丈夫。防水はなくてもいいわん", "score": 0, "next": null, "keywords": ["モバイルバッテリー アウトドア 20000mAh 大容量 キャンプ Anker"] },
+        { "label": "ソーラー充電もできるタイプが気になるわん", "score": 1, "next": null, "keywords": ["ソーラーモバイルバッテリー 防水 アウトドア キャンプ 太陽光充電"] }
+      ]
+    },
+
+    {
+      "id": 24,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+
+    {
+      "id": 28,
+      "text": "ケーブル内蔵！どの端子のケーブルが内蔵されているとうれしいわん？",
+      "options": [
+        { "label": "USB-C！最近の機器はほとんどこれだから欲しいわん", "score": 2, "next": 29 },
+        { "label": "Lightning！iPhoneユーザーだから必要だわん（旧型）", "score": 0, "next": null, "keywords": ["モバイルバッテリー Lightning ケーブル内蔵 iPhone Anker"] },
+        { "label": "USB-CとLightningのどちらも内蔵されているのが便利だわん", "score": 1, "next": null, "keywords": ["モバイルバッテリー USB-C Lightning 両対応 ケーブル内蔵 Anker CIO"] }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "USB-Cケーブル内蔵！容量はどのくらいがいいわん？",
+      "options": [
+        { "label": "5000〜10000mAh。軽さとのバランスがいいやつだわん", "score": 1, "next": null, "keywords": ["USB-C ケーブル内蔵 モバイルバッテリー 10000mAh Anker 633"] },
+        { "label": "20000mAh以上の大容量でもケーブル内蔵がいいわん", "score": 2, "next": null, "keywords": ["USB-C ケーブル内蔵 モバイルバッテリー 20000mAh CIO SMARTCOBY"] },
+        { "label": "とにかく薄くて軽いケーブル内蔵が欲しいわん", "score": 0, "next": null, "keywords": ["USB-C ケーブル内蔵 モバイルバッテリー コンパクト 軽量 Anker Nano"] }
+      ]
+    },
+
+    {
+      "id": 30,
+      "text": "スマホに直差し！iPhoneとAndroidどちら向けが欲しいわん？",
+      "options": [
+        { "label": "iPhone向け（Lightning端子が直接刺さる）のが欲しいわん", "score": 0, "next": null, "keywords": ["Lightning 直差し モバイルバッテリー iPhone コンパクト"] },
+        { "label": "USB-C直差しタイプが欲しいわん（最近のiPhoneもOK）", "score": 2, "next": 31 },
+        { "label": "折りたたみ式プラグ付き！コンセントにも直差しできるやつがいいわん", "score": 1, "next": 41 }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "USB-C直差しモバイルバッテリー！容量はどのくらいがいいわん？",
+      "options": [
+        { "label": "5000mAh以下！スマホ1回分のミニサイズで十分だわん", "score": 0, "next": null, "keywords": ["USB-C 直差し モバイルバッテリー 5000mAh スタック型 Anker Nano"] },
+        { "label": "10000mAhでスマホ2〜3回充電したいわん", "score": 1, "next": null, "keywords": ["USB-C 直差し モバイルバッテリー 10000mAh CIO SMARTCOBY Pro"] },
+        { "label": "スマホに挿したまま持ち歩けるスリムタイプがいいわん", "score": 2, "next": null, "keywords": ["USB-C スタック型 モバイルバッテリー Anker 511 スリム"] }
+      ]
+    },
+
+    {
+      "id": 32,
+      "text": "MagSafe・ワイヤレス充電！Qi2対応を求めているわん？",
+      "options": [
+        { "label": "Qi2（最大15W）対応！最速ワイヤレスが欲しいわん", "score": 2, "next": 33 },
+        { "label": "MagSafe互換（磁石で吸着）なら十分だわん", "score": 1, "next": 33 },
+        { "label": "ワイヤレス充電ができれば規格は何でもいいわん", "score": 0, "next": 34 }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "MagSafeバッテリー！容量と充電しながら使う「パススルー」は必要だわん？",
+      "options": [
+        { "label": "5000mAh。iPhoneに貼り付けたまま持ち歩きたいわん", "score": 1, "next": null, "keywords": ["MagSafe モバイルバッテリー 5000mAh Qi2 Anker 633 マグネット"] },
+        { "label": "充電しながら自分も充電（パススルー）できるのがいいわん", "score": 2, "next": null, "keywords": ["MagSafe モバイルバッテリー パススルー Qi2 Anker 637 CIO"] },
+        { "label": "スタンドにもなるMagSafeバッテリーが欲しいわん", "score": 0, "next": null, "keywords": ["MagSafe モバイルバッテリー スタンド Qi2 iPhone 縦置き"] }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "ワイヤレス充電バッテリー！同時有線充電もできるといいわん？",
+      "options": [
+        { "label": "ワイヤレスとUSB-C両方同時に使えるのがいいわん", "score": 2, "next": null, "keywords": ["モバイルバッテリー ワイヤレス充電 USB-C 同時充電 Anker 737"] },
+        { "label": "ワイヤレスだけでOK、とにかく薄くしたいわん", "score": 0, "next": null, "keywords": ["モバイルバッテリー ワイヤレス充電 薄型 Qi コンパクト"] },
+        { "label": "スマホを乗せるだけのスタンド型が欲しいわん", "score": 1, "next": null, "keywords": ["モバイルバッテリー ワイヤレス充電 スタンド型 Qi Anker"] }
+      ]
+    },
+
+    {
+      "id": 35,
+      "text": "急速充電バッテリー！スマホへの出力と、本体への入力、どちらを重視するわん？",
+      "options": [
+        { "label": "出力重視！スマホを30W以上で急速充電したいわん", "score": 2, "next": 36 },
+        { "label": "入力重視！バッテリー自体を素早く満充電にしたいわん", "score": 1, "next": 37 },
+        { "label": "どちらも！入力も出力も急速対応がいいわん", "score": 0, "next": 36 }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "急速出力バッテリー！iPhoneとAndroid、どちら向けだわん？",
+      "options": [
+        { "label": "iPhone向け！USB-C 20W出力でiPhoneを急速充電したいわん", "score": 1, "next": null, "keywords": ["モバイルバッテリー USB-C 20W PD iPhone 急速充電 Anker 737"] },
+        { "label": "Galaxy・Pixel向け！25〜45W出力対応がいいわん", "score": 2, "next": null, "keywords": ["モバイルバッテリー 45W USB-C PD Galaxy Pixel 急速充電 Anker 747"] },
+        { "label": "どちらでもOK！30W以上あれば十分だわん", "score": 0, "next": null, "keywords": ["モバイルバッテリー 30W USB-C PD 急速充電 マルチ Anker CIO"] }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "自分自身の充電が速いバッテリー！何時間で満充電になるとうれしいわん？",
+      "options": [
+        { "label": "1〜2時間で満充電！30W以上の入力対応がいいわん", "score": 2, "next": null, "keywords": ["モバイルバッテリー 高速充電 入力 30W 20000mAh Anker UGREEN"] },
+        { "label": "3〜4時間でOK。入力は18W程度でいいわん", "score": 1, "next": null, "keywords": ["モバイルバッテリー 18W 入力充電 20000mAh Anker PowerCore"] },
+        { "label": "夜に充電すれば朝には満タンならいいわん", "score": 0, "next": null, "keywords": ["モバイルバッテリー 大容量 夜間充電 コスパ ROMOSS 30000mAh"] }
+      ]
+    },
+
+    {
+      "id": 38,
+      "text": "PC対応バッテリー！ノートPCを何ワットで充電したいわん？",
+      "options": [
+        { "label": "65W！MacBookや薄型PCを急速充電したいわん", "score": 2, "next": 39 },
+        { "label": "45W！軽量ノートPCを補助充電できればOKだわん", "score": 1, "next": 39 },
+        { "label": "100W以上！ゲーミングPCや大型ノートPCも使いたいわん", "score": 0, "next": 40 }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "PC充電バッテリー！容量はどのくらいを求めているわん？",
+      "options": [
+        { "label": "20000mAhくらい！スマホとPCを両方カバーしたいわん", "score": 1, "next": null, "keywords": ["モバイルバッテリー 20000mAh 65W USB-C PD MacBook Anker 737"] },
+        { "label": "30000mAh以上の超大容量！旅行中もPCが使えるようにしたいわん", "score": 2, "next": null, "keywords": ["モバイルバッテリー 30000mAh 65W USB-C PD ノートPC 旅行 Anker UGREEN"] },
+        { "label": "できるだけ軽く！15000mAh程度でPCも充電できるやつがいいわん", "score": 0, "next": null, "keywords": ["モバイルバッテリー 15000mAh 45W USB-C PD 軽量 MacBook Air CIO"] }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "100W以上のPC充電バッテリー！ポータブル電源も検討してるわん？",
+      "options": [
+        { "label": "はい！ポータブル電源でゲーミングPCも使いたいわん", "score": 2, "next": 48 },
+        { "label": "いいえ！バッテリーサイズ内で100W出力を求めているわん", "score": 1, "next": null, "keywords": ["モバイルバッテリー 100W USB-C PD 30000mAh UGREEN Anker 747"] },
+        { "label": "ACアダプター代わりになる折りたたみプラグ付きが欲しいわん", "score": 0, "next": 41 }
+      ]
+    },
+
+    {
+      "id": 41,
+      "text": "プラグ内蔵バッテリー！充電器とバッテリー一体型は何Wがいいわん？",
+      "options": [
+        { "label": "10000mAh＋20W！コンパクトな1台2役が欲しいわん", "score": 0, "next": null, "keywords": ["モバイルバッテリー 充電器一体型 10000mAh 20W USB-C Anker 633"] },
+        { "label": "10000mAh＋65W！PCも充電できる最強の1台2役だわん", "score": 2, "next": 42 },
+        { "label": "5000mAh程度の超コンパクト1台2役がいいわん", "score": 1, "next": null, "keywords": ["モバイルバッテリー 充電器一体型 5000mAh コンパクト USB-C CIO SMARTCOBY"] }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "65Wの充電器一体型バッテリー！MacBookユーザーだわん？",
+      "options": [
+        { "label": "MacBookユーザー！MagSafe互換のが欲しいわん", "score": 2, "next": null, "keywords": ["モバイルバッテリー 充電器一体型 65W MacBook USB-C MagSafe互換 Anker 737 CIO"] },
+        { "label": "WindowsノートPC向け！USB-C PDで充電できればOKだわん", "score": 1, "next": null, "keywords": ["モバイルバッテリー 充電器一体型 65W ノートPC USB-C PD Anker UGREEN"] },
+        { "label": "PCは使わないけど、スマホへの急速充電がメインだわん", "score": 0, "next": null, "keywords": ["モバイルバッテリー 充電器一体型 30W スマホ 急速充電 CIO SMARTCOBY Pro"] }
+      ]
+    },
+
+    {
+      "id": 43,
+      "text": "残量表示にこだわるわん！どんな表示が欲しいわん？",
+      "options": [
+        { "label": "数字でパーセント表示！ドットやバーは嫌だわん", "score": 2, "next": 44 },
+        { "label": "4段階のLEDランプ表示で十分だわん", "score": 0, "next": null, "keywords": ["モバイルバッテリー LEDランプ残量表示 10000mAh Anker ROMOSS コスパ"] },
+        { "label": "スマートフォンと残量を同期できるアプリ連携があるといいわん", "score": 1, "next": null, "keywords": ["モバイルバッテリー アプリ連携 残量確認 Anker PowerCore Bluetooth"] }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "数字表示バッテリー！どんなデザインが好みだわん？",
+      "options": [
+        { "label": "シンプルでスタイリッシュ！ブラックやホワイトがいいわん", "score": 0, "next": null, "keywords": ["モバイルバッテリー 数字残量表示 シンプル Anker 737 20000mAh"] },
+        { "label": "かわいいデザインやカラフルなものがいいわん", "score": 2, "next": null, "keywords": ["モバイルバッテリー 数字表示 かわいい おしゃれ カラー デザイン Anker nano"] },
+        { "label": "とにかく大容量で数字表示なら何でもいいわん", "score": 1, "next": null, "keywords": ["モバイルバッテリー 数字残量表示 大容量 20000mAh 30000mAh ROMOSS"] }
+      ]
+    },
+
+    {
+      "id": 45,
+      "text": "信頼ブランド重視！特にどのメーカーが気になるわん？",
+      "options": [
+        { "label": "Anker！世界No.1充電ブランドが安心だわん", "score": 2, "next": 46 },
+        { "label": "CIO！日本製の高品質バッテリーが欲しいわん", "score": 1, "next": 47 },
+        { "label": "UGREEN！コスパと品質のバランスがいいと聞いたわん", "score": 0, "next": null, "keywords": ["UGREEN モバイルバッテリー 20000mAh USB-C PD 急速充電 信頼 日本対応"] }
+      ]
+    },
+    {
+      "id": 46,
+      "text": "Ankerバッテリー！どのシリーズが合いそうだわん？",
+      "options": [
+        { "label": "PowerCore！定番の大容量ロングセラーが欲しいわん", "score": 1, "next": null, "keywords": ["Anker PowerCore 20000mAh PD USB-C 急速充電 定番"] },
+        { "label": "Nano！超コンパクト・軽量シリーズが欲しいわん", "score": 0, "next": null, "keywords": ["Anker PowerCore Nano 10000mAh コンパクト 軽量 USB-C"] },
+        { "label": "Prime！最上位シリーズの超高性能が欲しいわん", "score": 2, "next": null, "keywords": ["Anker Prime モバイルバッテリー 20000mAh 200W 急速充電 最高峰"] }
+      ]
+    },
+    {
+      "id": 47,
+      "text": "CIOバッテリー！どの機能が魅力的に感じるわん？",
+      "options": [
+        { "label": "SMARTCOBY！コンパクトで出力が高い定番モデルが欲しいわん", "score": 1, "next": null, "keywords": ["CIO SMARTCOBY Pro モバイルバッテリー USB-C PD 充電器一体型"] },
+        { "label": "大容量モデル！CIOの大容量バッテリーが欲しいわん", "score": 2, "next": null, "keywords": ["CIO モバイルバッテリー 20000mAh USB-C PD 日本メーカー 高品質"] },
+        { "label": "充電器一体型！CIOのコンセント直差しモデルが欲しいわん", "score": 0, "next": null, "keywords": ["CIO SMARTCOBY Pro PLUG 充電器一体型 モバイルバッテリー USB-C"] }
+      ]
+    },
+
+    {
+      "id": 48,
+      "text": "ポータブル電源！どんな用途がメインだわん？",
+      "options": [
+        { "label": "防災・停電対策！家の電化製品も動かしたいわん", "score": 2, "next": 49 },
+        { "label": "キャンプ！電気毛布や調理器具を動かしたいわん", "score": 1, "next": 50 },
+        { "label": "車中泊！ポータブル電源でDIY車中泊を楽しみたいわん", "score": 0, "next": null, "keywords": ["ポータブル電源 車中泊 500Wh Jackery EcoFlow 車 アウトドア"] }
+      ]
+    },
+    {
+      "id": 49,
+      "text": "防災向けポータブル電源！どのくらいの容量を想定してるわん？",
+      "options": [
+        { "label": "500Wh程度。スマホや照明を数日賄えれば十分だわん", "score": 1, "next": null, "keywords": ["ポータブル電源 500Wh 防災 停電 Jackery 521 EcoFlow RIVER 2"] },
+        { "label": "1000Wh以上！冷蔵庫や電子レンジも少し動かしたいわん", "score": 2, "next": null, "keywords": ["ポータブル電源 1000Wh 防災 家電 Jackery 1000 EcoFlow DELTA 2"] },
+        { "label": "2000Wh以上の大容量！数日間の停電に完全対応したいわん", "score": 0, "next": null, "keywords": ["ポータブル電源 2000Wh 防災 大容量 EcoFlow DELTA Pro Jackery 2000"] }
+      ]
+    },
+    {
+      "id": 50,
+      "text": "キャンプ用ポータブル電源！ソーラーパネルとセットで使いたいわん？",
+      "options": [
+        { "label": "ソーラーパネルも買って、電源不要のキャンプをしたいわん！", "score": 2, "next": null, "keywords": ["ポータブル電源 ソーラーパネル セット Jackery 500 EcoFlow キャンプ アウトドア"] },
+        { "label": "ポータブル電源単体でOK。ソーラーは考えてないわん", "score": 0, "next": null, "keywords": ["ポータブル電源 キャンプ 300Wh 500Wh Jackery EcoFlow RIVER アウトドア"] },
+        { "label": "まずは小さいやつから試したいわん", "score": 1, "next": null, "keywords": ["ポータブル電源 小型 軽量 キャンプ 入門 Jackery 300 EcoFlow RIVER mini"] }
+      ]
+    }
+  ]
+}

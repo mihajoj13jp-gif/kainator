@@ -1,0 +1,468 @@
+{
+  "category": "case_cover",
+  "start_id": 1,
+  "max_questions": 20,
+  "questions": [
+    {
+      "id": 1,
+      "text": "大切なスマホをお洒落に守るわん！予算はどのくらいで考えてますわん？",
+      "options": [
+        { "label": "1,500円前後のコスパ重視で探したいわん", "score": 0, "next": 2, "maxPrice": 2000 },
+        { "label": "3,000円〜5,000円。人気ブランドのものがいいわん", "score": 1, "next": 2, "minPrice": 3000, "maxPrice": 5000 },
+        { "label": "8,000円以上！本革や最高級の素材がいいわん", "score": 2, "next": 2, "minPrice": 8000 }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "一番「譲れないポイント」はどこだわん？",
+      "options": [
+        { "label": "とにかく頑丈！落としても壊れない「保護力」だわん", "score": 2, "next": 12 },
+        { "label": "スマホ本体の色を活かせる「デザイン」だわん", "score": 1, "next": 20 },
+        { "label": "カードが入るなどの「便利さ」だわん", "score": 0, "next": 28 }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "ケースの「形」はどっちのタイプが好みだわん？",
+      "options": [
+        { "label": "画面をすぐ操作できる「背面カバー」タイプだわん", "score": 1, "next": 4 },
+        { "label": "画面も保護できて安心な「手帳型」だわん", "score": 2, "next": 33 },
+        { "label": "バンパーなど、もっと軽やかなのがいいわん", "score": 0, "next": 37 }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "スマホ本体の色、見せたい派だわん？",
+      "options": [
+        { "label": "透明なケースで、本体の色を自慢したいわん！", "score": 0, "next": 39 },
+        { "label": "ケース自体の色や柄を楽しみたいわん", "score": 2, "next": 5 },
+        { "label": "透け感のある「半透明（マット）」がいいわん", "score": 1, "next": 42 }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "最近流行りの「スマホショルダー（肩掛け）」に興味あるわん？",
+      "options": [
+        { "label": "ストラップを付けて、肩から掛けたいわん！", "score": 2, "next": 44 },
+        { "label": "手で持つかカバンに入れるから、いらないわん", "score": 0, "next": 6 },
+        { "label": "取り外せるタイプなら使ってみたいわん", "score": 1, "next": 44 }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "ケースの「手触り」はどんなのが好きだわん？",
+      "options": [
+        { "label": "滑りにくいシリコンやラバー系がいいわん", "score": 1, "next": 7 },
+        { "label": "さらさらした指紋がつかない素材がいいわん", "score": 0, "next": 7 },
+        { "label": "レザー（革）や布の温かみが欲しいわん", "score": 2, "next": 46 }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "iPhoneなら「MagSafe（磁石）」でピタッとくっつく機能は使うわん？",
+      "options": [
+        { "label": "磁石対応のケースがいいわん！", "score": 2, "next": 48 },
+        { "label": "特に使わない・Androidだからいらないわん", "score": 0, "next": 8 },
+        { "label": "便利そうだから対応してると嬉しいわん", "score": 1, "next": 48 }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "カードは何枚くらい「収納」したいわん？",
+      "options": [
+        { "label": "免許証やクレカをしっかり3枚以上入れたいわん", "score": 2, "next": 33 },
+        { "label": "1枚あれば十分だわん", "score": 1, "next": 29 },
+        { "label": "何も入れない。薄さが一番だわん", "score": 0, "next": 9 }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "「スマホリング」や「スタンド」は最初から付いてる方がいいわん？",
+      "options": [
+        { "label": "動画を見たいから、スタンドになるのがいいわん", "score": 2, "next": 50 },
+        { "label": "指を通せるリング付きがいいわん", "score": 1, "next": 50 },
+        { "label": "出っ張りがないフラットなのがいいわん", "score": 0, "next": 10 }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "「米軍MIL規格」みたいな、ゴツくて最強の耐衝撃性に惹かれるわん？",
+      "options": [
+        { "label": "最強のお宝ガードが欲しいわん！", "score": 2, "next": 13 },
+        { "label": "そこまでゴツくない、標準的なのでいいわん", "score": 0, "next": 11 },
+        { "label": "デザインと強さ、両方大事だわん", "score": 1, "next": 14 }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "ケースと一緒に、画面を守る「保護フィルム」も探してるわん？",
+      "options": [
+        { "label": "ガラスフィルムも一緒に新調したいわん！", "score": 2, "next": null, "keywords": ["スマホケース 保護フィルム セット ガラスフィルム 9H"] },
+        { "label": "ケースだけで大丈夫だわん", "score": 0, "next": null, "keywords": ["スマホケース 薄型 軽量 スリム TPU"] },
+        { "label": "カメラレンズを守るカバーも欲しいわん", "score": 1, "next": null, "keywords": ["スマホケース カメラレンズ保護 強化ガラス セット"] }
+      ]
+    },
+
+    {
+      "id": 12,
+      "text": "保護力重視！どのスマホを使っているわん？",
+      "options": [
+        { "label": "iPhoneを使っているわん", "score": 1, "next": 13 },
+        { "label": "Galaxyを使っているわん", "score": 0, "next": 15 },
+        { "label": "Pixel・その他Androidを使っているわん", "score": 2, "next": 17 }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "iPhone用！どのくらいの耐衝撃性を求めているわん？",
+      "options": [
+        { "label": "最強！MIL規格・落下テストをクリアした本格防御ケースだわん", "score": 2, "next": null, "keywords": ["iPhone ケース MIL規格 耐衝撃 Spigen タフ アーマー UAG"] },
+        { "label": "しっかり守れればOK。有名ブランドのスタンダードモデルがいいわん", "score": 1, "next": null, "keywords": ["iPhone ケース Spigen ウルトラハイブリッド Ringke UGREEN"] },
+        { "label": "防水・防塵もついているケースがいいわん", "score": 0, "next": 19 }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "デザイン＋強さ！どのスマホを使っているわん？",
+      "options": [
+        { "label": "iPhoneだわん", "score": 1, "next": null, "keywords": ["iPhone ケース おしゃれ 耐衝撃 Casetify LOOF Spigen クリア"] },
+        { "label": "Galaxyだわん", "score": 0, "next": null, "keywords": ["Galaxy ケース 耐衝撃 おしゃれ Spigen Samsung 純正"] },
+        { "label": "Pixelだわん", "score": 2, "next": null, "keywords": ["Google Pixel ケース 耐衝撃 おしゃれ Spigen LOOF"] }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Galaxy用！重視するのは耐衝撃？それとも薄さだわん？",
+      "options": [
+        { "label": "耐衝撃最優先！MIL規格を通過したものがいいわん", "score": 2, "next": null, "keywords": ["Galaxy ケース MIL規格 耐衝撃 UAG Spigen タフ Samsung"] },
+        { "label": "薄くてスリム！Galaxyの美しさを活かしたいわん", "score": 0, "next": null, "keywords": ["Galaxy ケース 薄型 スリム クリア Spigen Ringke UGREEN"] },
+        { "label": "Samsung純正ケースが安心だわん", "score": 1, "next": null, "keywords": ["Samsung Galaxy 純正ケース Smart View 公式"] }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Pixel用！どのPixelを使っているわん？",
+      "options": [
+        { "label": "Pixel 9 / 9 Pro / 9 Pro XLだわん", "score": 2, "next": 18 },
+        { "label": "Pixel 8 / 8 Proだわん", "score": 1, "next": null, "keywords": ["Google Pixel 8 ケース 耐衝撃 Spigen LOOF クリア"] },
+        { "label": "Pixel 7 / 7 Pro以前だわん", "score": 0, "next": null, "keywords": ["Google Pixel 7 ケース 耐衝撃 Spigen Ringke"] }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Pixel 9用ケース！耐衝撃に加えてもう一つ重視することはあるわん？",
+      "options": [
+        { "label": "スタンド機能も欲しいわん", "score": 2, "next": null, "keywords": ["Google Pixel 9 ケース スタンド 耐衝撃 MIL Spigen"] },
+        { "label": "とにかく薄くて軽い耐衝撃ケースがいいわん", "score": 1, "next": null, "keywords": ["Google Pixel 9 ケース 薄型 耐衝撃 TPU Spigen Ringke"] },
+        { "label": "クリアな見た目で保護力があるのがいいわん", "score": 0, "next": null, "keywords": ["Google Pixel 9 クリアケース 耐衝撃 透明 Spigen Ringke"] }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "防水ケース！どんな場面で使うわん？",
+      "options": [
+        { "label": "海やプールでの完全防水！水中写真が撮りたいわん", "score": 2, "next": null, "keywords": ["iPhone 防水ケース 完全防水 水中写真 海 Catalyst JOTO IP68"] },
+        { "label": "お風呂や雨の日のために防水ケースが欲しいわん", "score": 1, "next": null, "keywords": ["iPhone 防水ケース お風呂 雨 防滴 IPX4 IP67"] },
+        { "label": "アウトドアで砂や泥から守りたいわん", "score": 0, "next": null, "keywords": ["iPhone 防水 防塵ケース アウトドア IP68 Catalyst LifeProof"] }
+      ]
+    },
+
+    {
+      "id": 20,
+      "text": "デザイン重視！どんなデザインが好みだわん？",
+      "options": [
+        { "label": "かわいいキャラクターや絵柄のケースが欲しいわん", "score": 2, "next": 21 },
+        { "label": "シンプルでおしゃれな単色・無地のケースがいいわん", "score": 0, "next": 23 },
+        { "label": "高級感のある大人っぽいデザインが好きだわん", "score": 1, "next": 25 }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "キャラクターケース！どんなテイストが好みだわん？",
+      "options": [
+        { "label": "サンリオ・ディズニーなどの定番キャラが好きだわん", "score": 2, "next": 22 },
+        { "label": "アニメ・ゲームのキャラクターグッズが欲しいわん", "score": 1, "next": null, "keywords": ["iPhone ケース アニメ キャラクター グッズ コラボ"] },
+        { "label": "トレンドのイラスト系・韓国っぽいデザインがいいわん", "score": 0, "next": null, "keywords": ["iPhone ケース 韓国 かわいい トレンド フラワー 量産型"] }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "サンリオ・ディズニーキャラ！どのキャラが好きだわん？",
+      "options": [
+        { "label": "サンリオ（マイメロ・シナモロール・ハローキティなど）だわん", "score": 2, "next": null, "keywords": ["iPhone ケース サンリオ マイメロ シナモロール ハローキティ"] },
+        { "label": "ディズニー（プーさん・ミッキーなど）だわん", "score": 1, "next": null, "keywords": ["iPhone ケース ディズニー プーさん ミッキー くまのプーさん"] },
+        { "label": "ジブリ（トトロ・千と千尋など）が好きだわん", "score": 0, "next": null, "keywords": ["iPhone ケース ジブリ トトロ 千と千尋 となりのトトロ"] }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "シンプルケース！どんな色・質感が好みだわん？",
+      "options": [
+        { "label": "真っ黒か真っ白のモノトーンがいいわん", "score": 0, "next": null, "keywords": ["スマホケース シンプル 黒 白 無地 モノトーン Spigen Ringke"] },
+        { "label": "くすみカラー・パステル系のやさしい色がいいわん", "score": 2, "next": 24 },
+        { "label": "マット質感でさらさらしたフロストがいいわん", "score": 1, "next": null, "keywords": ["スマホケース マット フロスト 半透明 スリム おしゃれ"] }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "くすみカラーケース！どのスマホ用を探しているわん？",
+      "options": [
+        { "label": "iPhone用だわん", "score": 1, "next": null, "keywords": ["iPhone ケース くすみカラー パステル おしゃれ 大人かわいい"] },
+        { "label": "Galaxy用だわん", "score": 0, "next": null, "keywords": ["Galaxy ケース くすみカラー パステル おしゃれ かわいい"] },
+        { "label": "Pixel用だわん", "score": 2, "next": null, "keywords": ["Google Pixel ケース くすみカラー おしゃれ パステル"] }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "高級感ある大人ケース！素材へのこだわりはあるわん？",
+      "options": [
+        { "label": "本革！経年変化を楽しめるレザーケースが欲しいわん", "score": 2, "next": 46 },
+        { "label": "アルミ・チタンなど金属素材が好きだわん", "score": 1, "next": null, "keywords": ["スマホケース アルミ バンパー メタル 高級 iPhone Galaxy"] },
+        { "label": "カーボン調・バーチャルレザーなどのプレミアム素材がいいわん", "score": 0, "next": null, "keywords": ["スマホケース カーボン 高級感 おしゃれ ビジネス Pitaka"] }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+
+    {
+      "id": 28,
+      "text": "機能重視！どんな便利機能が欲しいわん？",
+      "options": [
+        { "label": "カードや現金が入る「手帳・財布型」が欲しいわん", "score": 2, "next": 33 },
+        { "label": "スタンドになる「キックスタンド付き」が欲しいわん", "score": 1, "next": 50 },
+        { "label": "カードポケットが1〜2枚つくシンプルタイプがいいわん", "score": 0, "next": 29 }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "カード1〜2枚収納！スマホとどう持ち歩くわん？",
+      "options": [
+        { "label": "ケースの背面にカードをスッと差し込めるのがいいわん", "score": 2, "next": 30 },
+        { "label": "ケースとカードが一体化した「カードホルダー型」がいいわん", "score": 1, "next": 30 },
+        { "label": "マグネットで着脱できるカードウォレットがいいわん", "score": 0, "next": 31 }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "カード収納ケース！iPhoneとAndroid、どちら用だわん？",
+      "options": [
+        { "label": "iPhone用！MagSafe対応のカード収納も気になるわん", "score": 2, "next": null, "keywords": ["iPhone ケース カードポケット MagSafe 対応 Spigen Ringke"] },
+        { "label": "Galaxy用のカード収納ケースが欲しいわん", "score": 1, "next": null, "keywords": ["Galaxy ケース カードポケット 背面 スリム Samsung"] },
+        { "label": "Pixel用のカード収納ケースが欲しいわん", "score": 0, "next": null, "keywords": ["Google Pixel ケース カードポケット 背面 収納 スリム"] }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "マグネット着脱ウォレット！MagSafe対応のiPhoneユーザーだわん？",
+      "options": [
+        { "label": "iPhoneユーザー！MagSafeでピタッとつくウォレットが欲しいわん", "score": 2, "next": 32 },
+        { "label": "Androidだけどマグネットでつくモバイルウォレットがいいわん", "score": 1, "next": null, "keywords": ["スマホ マグネット ウォレット 背面 カード Android 着脱"] },
+        { "label": "どちらでも、カードを磁石でくっつけたいわん", "score": 0, "next": 32 }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "MagSafeウォレット！Apple純正と互換品、どちらがいいわん？",
+      "options": [
+        { "label": "Apple純正MagSafe対応ウォレット！品質最優先だわん", "score": 2, "next": null, "keywords": ["Apple MagSafe 対応 ウォレット 純正 iPhone カード"] },
+        { "label": "Ankerや人気メーカーの互換ウォレットで十分だわん", "score": 1, "next": null, "keywords": ["MagSafe 対応 ウォレット 互換 iPhone Anker Moft コスパ"] },
+        { "label": "フロントポケット付きで現金も入るウォレットケースがいいわん", "score": 0, "next": null, "keywords": ["MagSafe ウォレットケース カード 現金 iPhone 手帳型 着脱"] }
+      ]
+    },
+
+    {
+      "id": 33,
+      "text": "手帳型ケース！どのスマホ用だわん？",
+      "options": [
+        { "label": "iPhone用だわん", "score": 1, "next": 34 },
+        { "label": "Galaxy用だわん", "score": 0, "next": 35 },
+        { "label": "Pixel・その他Android用だわん", "score": 2, "next": 36 }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "iPhone手帳型！素材はどちらが好みだわん？",
+      "options": [
+        { "label": "本革仕立て！経年変化を楽しみたいわん", "score": 2, "next": null, "keywords": ["iPhone 手帳型ケース 本革 レザー 高品質 カード収納 LOOF"] },
+        { "label": "PUレザー（合皮）でコスパよく！おしゃれなのがいいわん", "score": 1, "next": null, "keywords": ["iPhone 手帳型ケース PUレザー おしゃれ カード 鏡 女性向け"] },
+        { "label": "ファブリック（布）系のやわらかいケースがいいわん", "score": 0, "next": null, "keywords": ["iPhone 手帳型ケース ファブリック 布 おしゃれ シンプル"] }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "Galaxy手帳型！Samsung純正とサードパーティ、どちらがいいわん？",
+      "options": [
+        { "label": "Samsung純正のSmart View Walletが安心だわん", "score": 2, "next": null, "keywords": ["Samsung Galaxy 手帳型 純正 Smart View Wallet Cover 公式"] },
+        { "label": "サードパーティでおしゃれな手帳型が欲しいわん", "score": 1, "next": null, "keywords": ["Galaxy 手帳型ケース おしゃれ レザー カード スタンド"] },
+        { "label": "耐衝撃＋カード収納を両立した手帳型がいいわん", "score": 0, "next": null, "keywords": ["Galaxy 手帳型ケース 耐衝撃 カード 保護 スタンド"] }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "Pixel手帳型！重視するのは何だわん？",
+      "options": [
+        { "label": "シンプルでシックな手帳型が欲しいわん", "score": 0, "next": null, "keywords": ["Google Pixel 手帳型ケース シンプル レザー カード LOOF"] },
+        { "label": "カラフルでかわいいデザインの手帳型がいいわん", "score": 2, "next": null, "keywords": ["Google Pixel 手帳型ケース かわいい カラー おしゃれ レザー"] },
+        { "label": "スタンド機能付きの手帳型が欲しいわん", "score": 1, "next": null, "keywords": ["Google Pixel 手帳型ケース スタンド カード収納 横置き"] }
+      ]
+    },
+
+    {
+      "id": 37,
+      "text": "バンパーケース！どんな素材のものが好みだわん？",
+      "options": [
+        { "label": "アルミやチタンのメタルバンパーがかっこいいわん", "score": 2, "next": null, "keywords": ["スマホ バンパーケース アルミ メタル iPhone Galaxy おしゃれ"] },
+        { "label": "TPUやポリカーボネートの軽量バンパーがいいわん", "score": 1, "next": null, "keywords": ["スマホ バンパーケース 軽量 TPU クリア iPhone Spigen"] },
+        { "label": "フレームだけ守れるシンプルなバンパーがいいわん", "score": 0, "next": null, "keywords": ["スマホ バンパーケース シンプル 薄型 サイドのみ 落下防止"] }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+
+    {
+      "id": 39,
+      "text": "クリアケース！どのスマホ用を探しているわん？",
+      "options": [
+        { "label": "iPhone用のクリアケースだわん", "score": 1, "next": 40 },
+        { "label": "Galaxy用のクリアケースだわん", "score": 0, "next": null, "keywords": ["Samsung Galaxy クリアケース 透明 Spigen Ringke 黄変しない"] },
+        { "label": "Pixel用のクリアケースだわん", "score": 2, "next": null, "keywords": ["Google Pixel クリアケース 透明 Spigen Ringke 黄変なし"] }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "iPhoneクリアケース！「黄変しない」素材へのこだわりはあるわん？",
+      "options": [
+        { "label": "黄ばみが嫌い！長く使っても透明なままのが欲しいわん", "score": 2, "next": 41 },
+        { "label": "安くてとりあえずクリアならOKだわん", "score": 0, "next": null, "keywords": ["iPhone クリアケース 透明 安い コスパ TPU Ringke"] },
+        { "label": "Apple純正のクリアケースが欲しいわん", "score": 1, "next": null, "keywords": ["iPhone Apple 純正 クリアケース MagSafe 対応 透明"] }
+      ]
+    },
+    {
+      "id": 41,
+      "text": "黄変しないiPhoneクリアケース！MagSafe対応も欲しいわん？",
+      "options": [
+        { "label": "MagSafeも使えるクリアケースが欲しいわん", "score": 2, "next": null, "keywords": ["iPhone クリアケース MagSafe 対応 黄変しない Spigen Ringke Moft"] },
+        { "label": "MagSafeは必要ない、とにかく黄変しないのが欲しいわん", "score": 1, "next": null, "keywords": ["iPhone クリアケース 黄変なし 透明 CASEKOO Torras Spigen"] },
+        { "label": "軍隊規格MIL＋クリアの最強の組み合わせが欲しいわん！", "score": 0, "next": null, "keywords": ["iPhone クリアケース MIL規格 耐衝撃 透明 Spigen ウルトラハイブリッド UAG"] }
+      ]
+    },
+
+    {
+      "id": 42,
+      "text": "半透明（マット・フロスト）ケース！どのスマホ用だわん？",
+      "options": [
+        { "label": "iPhone用だわん", "score": 1, "next": 43 },
+        { "label": "Galaxy用だわん", "score": 0, "next": null, "keywords": ["Samsung Galaxy ケース マット 半透明 フロスト おしゃれ Ringke"] },
+        { "label": "Pixel用だわん", "score": 2, "next": null, "keywords": ["Google Pixel ケース マット 半透明 フロスト スリム おしゃれ"] }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "iPhoneマットケース！カラーバリエーションにこだわるわん？",
+      "options": [
+        { "label": "くすみカラーが豊富なブランドがいいわん", "score": 2, "next": null, "keywords": ["iPhone ケース マット くすみカラー フロスト おしゃれ 大人 Ringke Moft"] },
+        { "label": "シンプルなブラックかクリアフロストがいいわん", "score": 0, "next": null, "keywords": ["iPhone ケース フロスト マット ブラック クリア Spigen ウルトラハイブリッド"] },
+        { "label": "カラーより薄さと軽さを重視するわん", "score": 1, "next": null, "keywords": ["iPhone ケース マット 超薄型 軽量 0.3mm スリム フロスト"] }
+      ]
+    },
+
+    {
+      "id": 44,
+      "text": "ショルダーストラップ！どんなスタイルで使いたいわん？",
+      "options": [
+        { "label": "ケースにストラップホールがあるものがいいわん", "score": 1, "next": 45 },
+        { "label": "ストラップ付きのショルダーケースが欲しいわん", "score": 2, "next": null, "keywords": ["スマホ ショルダーケース ストラップ付き 肩掛け iPhone Galaxy おしゃれ"] },
+        { "label": "ハンドストラップ（持ち手）付きケースがいいわん", "score": 0, "next": null, "keywords": ["スマホケース ハンドストラップ 落下防止 iPhone Android かわいい"] }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "ストラップホール付きケース！どんなストラップを付けたいわん？",
+      "options": [
+        { "label": "チェーンや金属製のクールなストラップがいいわん", "score": 2, "next": null, "keywords": ["スマホケース ストラップホール チェーン 金属 おしゃれ iPhone Android"] },
+        { "label": "ファー・ビーズ・刺繍のかわいいストラップが欲しいわん", "score": 1, "next": null, "keywords": ["スマホケース ストラップホール かわいい ビーズ ファー 女性向け"] },
+        { "label": "シンプルなナイロンやレザーのストラップがいいわん", "score": 0, "next": null, "keywords": ["スマホケース ストラップホール シンプル レザー ナイロン iPhone"] }
+      ]
+    },
+
+    {
+      "id": 46,
+      "text": "レザーケース！どの革素材が好みだわん？",
+      "options": [
+        { "label": "牛本革！経年変化を味わいたいわん", "score": 2, "next": null, "keywords": ["スマホケース 本革 牛革 経年変化 高品質 LOOF iPhone Galaxy"] },
+        { "label": "イタリアンレザー！しなやかで高級感があるのがいいわん", "score": 1, "next": null, "keywords": ["スマホケース イタリアンレザー 本革 高品質 iPhone Galaxy おしゃれ"] },
+        { "label": "PUレザー（合皮）でコスパよくレザー感を楽しみたいわん", "score": 0, "next": null, "keywords": ["スマホケース PUレザー 合皮 おしゃれ コスパ iPhone Android"] }
+      ]
+    },
+    {
+      "id": 47,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+
+    {
+      "id": 48,
+      "text": "MagSafeケース！どのiPhoneに使うわん？",
+      "options": [
+        { "label": "iPhone 16 / 16 Plus用だわん", "score": 0, "next": 49 },
+        { "label": "iPhone 16 Pro / Pro Max用だわん", "score": 2, "next": 49 },
+        { "label": "iPhone 15シリーズ用だわん", "score": 1, "next": 49 }
+      ]
+    },
+    {
+      "id": 49,
+      "text": "MagSafeケースに加えてもう一つ重視することはあるわん？",
+      "options": [
+        { "label": "透明クリア！MagSafe対応でiPhoneの色を見せたいわん", "score": 1, "next": null, "keywords": ["iPhone MagSafe ケース クリア 透明 Spigen ウルトラハイブリッド Moft"] },
+        { "label": "耐衝撃！MagSafe対応で落下も防ぎたいわん", "score": 2, "next": null, "keywords": ["iPhone MagSafe ケース 耐衝撃 MIL Spigen Ringke UAG"] },
+        { "label": "カードも入るMagSafe対応ケースが欲しいわん", "score": 0, "next": null, "keywords": ["iPhone MagSafe ケース カードポケット Spigen Moft Ringke"] }
+      ]
+    },
+
+    {
+      "id": 50,
+      "text": "スタンド・リング付きケース！どのスマホ用だわん？",
+      "options": [
+        { "label": "iPhone用のスタンドケースが欲しいわん", "score": 1, "next": null, "keywords": ["iPhone ケース スタンド リング付き キックスタンド Spigen Ringke"] },
+        { "label": "Galaxy用のスタンドケースが欲しいわん", "score": 0, "next": null, "keywords": ["Galaxy ケース スタンド キックスタンド Samsung Spigen"] },
+        { "label": "Pixel用のスタンドケースが欲しいわん", "score": 2, "next": null, "keywords": ["Google Pixel ケース スタンド リング 360度 Spigen LOOF"] }
+      ]
+    }
+  ]
+}

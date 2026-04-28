@@ -1,0 +1,466 @@
+{
+  "category": "charger_cable",
+  "start_id": 1,
+  "max_questions": 20,
+  "questions": [
+    {
+      "id": 1,
+      "text": "充電のイライラをお宝で解決するわん！予算はどのくらいだわん？",
+      "options": [
+        { "label": "2,000円前後の手頃なものがいいわん", "score": 0, "next": 2, "maxPrice": 2000 },
+        { "label": "3,000円〜6,000円。少し高くても高品質なのがいいわん", "score": 1, "next": 2, "minPrice": 3000, "maxPrice": 6000 },
+        { "label": "1万円以上！家中の充電をこれ1つでまとめたいわん", "score": 2, "next": 2, "minPrice": 10000 }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "今、一番困っているのはどっちだわん？",
+      "options": [
+        { "label": "充電が遅い！もっと早く終わらせたいわん", "score": 2, "next": 12 },
+        { "label": "ケーブルがすぐ壊れる・絡まるのが嫌だわん", "score": 1, "next": 20 },
+        { "label": "コンセント周りがぐちゃぐちゃで整理したいわん", "score": 0, "next": 27 }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "充電器の「サイズ」は重視するわん？",
+      "options": [
+        { "label": "持ち運びたいから、指でつまめるくらい小さいのがいいわん", "score": 1, "next": 33 },
+        { "label": "家で使うから、大きくてもパワーがあるのがいいわん", "score": 2, "next": 4 },
+        { "label": "薄くてカバンの隙間に入るのがいいわん", "score": 0, "next": 33 }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "同時に「何台」の機械を充電したいわん？",
+      "options": [
+        { "label": "スマホ1台だけで十分だわん", "score": 0, "next": 5 },
+        { "label": "スマホとイヤホンなど、2台同時にしたいわん", "score": 1, "next": 5 },
+        { "label": "パソコンも含めて3台以上まとめて充電したいわん", "score": 2, "next": 38 }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "「ノートパソコン」もその充電器で使いたいわん？",
+      "options": [
+        { "label": "パソコンも充電できる強力なのが欲しいわん", "score": 2, "next": 41 },
+        { "label": "スマホやタブレットだけで十分だわん", "score": 0, "next": 6 },
+        { "label": "一応、将来的に使えたら嬉しいわん", "score": 1, "next": 6 }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "ケーブルの「触り心地」に興味あるわん？",
+      "options": [
+        { "label": "赤ちゃんのお肌みたいに「しっとり柔らかい」のがいいわん", "score": 2, "next": 7 },
+        { "label": "とにかく丈夫で、踏んでも平気な編み込みがいいわん", "score": 1, "next": 7 },
+        { "label": "普通のタイプでいいわん", "score": 0, "next": 7 }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "ケーブルの「長さ」はどのくらいが理想だわん？",
+      "options": [
+        { "label": "机の上で使うから、短くてスッキリするやつ(0.9m前後)", "score": 0, "next": 8 },
+        { "label": "寝転がって使いたいから、長いやつ(1.8m以上)", "score": 2, "next": 8 },
+        { "label": "どこでも使いやすい標準的な長さ(1.2m前後)", "score": 1, "next": 8 }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "iPhone（マグセーフ）なら、置くだけでくっつく「ワイヤレス」がいいわん？",
+      "options": [
+        { "label": "ピタッと貼るだけのワイヤレス充電がいいわん！", "score": 2, "next": 44 },
+        { "label": "ケーブルを抜き差しする方が確実で好きだわん", "score": 0, "next": 9 },
+        { "label": "スタンド型で、動画を見ながら充電したいわん", "score": 1, "next": 47 }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "使っているスマホや機械の「端子（穴の形）」はどれだわん？",
+      "options": [
+        { "label": "最近の主流、上下どっちでも刺せる「USB-C」だわん", "score": 2, "next": 10 },
+        { "label": "iPhoneの昔の形「ライトニング」だわん", "score": 0, "next": 50 },
+        { "label": "色々な端子が混ざっているわん", "score": 1, "next": 10 }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "充電器の「色」もお洒落にこだわりたいわん？",
+      "options": [
+        { "label": "スマホやPCの色に合わせて、お洒落な色が選べるのがいいわん", "score": 2, "next": 11 },
+        { "label": "清潔感のある白か、汚れが目立たない黒がいいわん", "score": 0, "next": 11 },
+        { "label": "特にこだわらないわん", "score": 1, "next": 11 }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "コンセントから遠い場所で使うための「電源タップ」も探してるわん？",
+      "options": [
+        { "label": "机の上のコンセントを増やすお宝も欲しいわん", "score": 2, "next": null, "keywords": ["USB電源タップ USB-C PD 急速充電 コンセント Anker UGREEN"] },
+        { "label": "壁のコンセントに刺す充電器だけでいいわん", "score": 0, "next": null, "keywords": ["USB充電器 コンセント USB-C PD 急速充電 Anker CIO"] },
+        { "label": "旅行に便利なコンパクトなのがいいわん", "score": 1, "next": 33 }
+      ]
+    },
+
+    {
+      "id": 12,
+      "text": "急速充電！使っているスマホはiPhoneとAndroid、どちらだわん？",
+      "options": [
+        { "label": "iPhoneを使っているわん", "score": 1, "next": 13 },
+        { "label": "Galaxy・Pixelなど高出力AndroidをもつAndroidだわん", "score": 2, "next": 16 },
+        { "label": "どちらも使っているわん（マルチ環境）", "score": 0, "next": 19 }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "iPhone急速充電！どのiPhoneを使ってるわん？",
+      "options": [
+        { "label": "iPhone 16 Pro / Pro Maxだわん（最大30W）", "score": 2, "next": 14 },
+        { "label": "iPhone 16 / 15 / 14系だわん（最大20〜25W）", "score": 1, "next": 15 },
+        { "label": "iPhone SEや古いモデルだわん", "score": 0, "next": null, "keywords": ["iPhone 急速充電 20W USB-C 充電器 Anker CIO MFi認証"] }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "iPhone 16 Pro用！充電器とケーブルをセットで揃えたいわん？",
+      "options": [
+        { "label": "30W充電器＋USB-Cケーブルをセットで欲しいわん", "score": 2, "next": null, "keywords": ["iPhone 16 Pro 30W 充電器 USB-C ケーブル セット Anker Apple CIO"] },
+        { "label": "充電器だけ欲しい（ケーブルは持ってるわん）", "score": 1, "next": null, "keywords": ["iPhone 16 Pro 急速充電 30W USB-C PD 充電器 Anker CIO UGREEN"] },
+        { "label": "ケーブルだけ欲しい（充電器は持ってるわん）", "score": 0, "next": null, "keywords": ["USB-C ケーブル iPhone 16 Pro MFi認証 高耐久 急速充電対応 Anker"] }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "iPhone 16/15/14！充電器は何ワットを買うべきだわん？",
+      "options": [
+        { "label": "20Wで十分！Apple公式推奨の急速充電がしたいわん", "score": 1, "next": null, "keywords": ["iPhone 20W USB-C PD 充電器 Anker CIO Apple公式 急速充電"] },
+        { "label": "25Wの少し余裕あるやつが欲しいわん", "score": 2, "next": null, "keywords": ["iPhone 25W USB-C PD 急速充電 充電器 Anker UGREEN"] },
+        { "label": "せっかくなら30W以上の高出力が欲しいわん", "score": 0, "next": null, "keywords": ["iPhone USB-C 30W PD 充電器 Anker 30W CIO UGREEN 急速"] }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Android急速充電！どのくらいの出力を求めているわん？",
+      "options": [
+        { "label": "25〜45W！Galaxyの標準急速充電ができればOKだわん", "score": 1, "next": 17 },
+        { "label": "65W以上！超高速でとにかく早く充電したいわん", "score": 2, "next": 18 },
+        { "label": "100W以上！PCも同じ充電器で使いたいわん", "score": 0, "next": 41 }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "45W急速充電！どのブランドの充電器がいいわん？",
+      "options": [
+        { "label": "Samsung純正！Galaxy専用設計が一番安心だわん", "score": 2, "next": null, "keywords": ["Samsung 45W 急速充電 純正 USB-C Galaxy Super Fast Charging"] },
+        { "label": "AnkerやUGREENのサードパーティ品でコスパよく！", "score": 1, "next": null, "keywords": ["45W USB-C PD GaN 充電器 Anker UGREEN Galaxy Pixel 急速充電"] },
+        { "label": "GaN（窒化ガリウム）チップ採用の小型・高性能が欲しいわん", "score": 0, "next": null, "keywords": ["45W GaN 充電器 小型 USB-C PD Anker CIO UGREEN 窒化ガリウム"] }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "65W以上超高速！複数ポートも必要だわん？",
+      "options": [
+        { "label": "1ポートで65W出してほしいわん（シンプル派）", "score": 1, "next": null, "keywords": ["65W USB-C PD GaN 充電器 1ポート Anker CIO UGREEN 急速充電"] },
+        { "label": "複数ポートで合計65W以上出るやつが欲しいわん", "score": 2, "next": 38 },
+        { "label": "100W以上！とにかくパワーが最優先だわん", "score": 0, "next": null, "keywords": ["100W GaN 充電器 USB-C PD 急速充電 Anker 736 UGREEN CIO"] }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "マルチデバイス急速充電！iPhone＋Androidを同時に急速充電したいわん？",
+      "options": [
+        { "label": "はい！2台同時でも急速充電を維持したいわん", "score": 2, "next": null, "keywords": ["USB-C USB-A 2ポート 急速充電 PD 45W 充電器 Anker CIO iphone android"] },
+        { "label": "1台ずつでいい、でも高出力が欲しいわん", "score": 1, "next": 16 },
+        { "label": "台数より小ささを重視！旅行に便利なやつが欲しいわん", "score": 0, "next": 33 }
+      ]
+    },
+
+    {
+      "id": 20,
+      "text": "耐久ケーブル！どの端子のケーブルがすぐ壊れるわん？",
+      "options": [
+        { "label": "USB-Cケーブルがすぐ折れてしまうわん", "score": 2, "next": 21 },
+        { "label": "Lightningケーブルがすぐ断線するわん", "score": 0, "next": 24 },
+        { "label": "どちらも壊れやすい…マルチケーブルが欲しいわん", "score": 1, "next": 26 }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "耐久USB-Cケーブル！どのくらいの耐久性を求めているわん？",
+      "options": [
+        { "label": "2万回以上の折り曲げに耐える最強ケーブルが欲しいわん！", "score": 2, "next": 22 },
+        { "label": "金属メッシュ（ナイロン編み込み）の頑丈なやつがいいわん", "score": 1, "next": 23 },
+        { "label": "断線しにくいとわかっているブランドのものが欲しいわん", "score": 0, "next": 23 }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "最強耐久USB-Cケーブル！急速充電対応（高ワット数）も必要だわん？",
+      "options": [
+        { "label": "240W対応！PCから何でも急速充電できる最強ケーブルが欲しいわん", "score": 2, "next": null, "keywords": ["USB-C ケーブル 240W 耐久 最強 2万回曲げ Anker Baseus UGREEN"] },
+        { "label": "100W対応で十分！PCとスマホどちらも使えるのがいいわん", "score": 1, "next": null, "keywords": ["USB-C ケーブル 100W 耐久 ナイロン編み込み Anker UGREEN Baseus"] },
+        { "label": "スマホ用（60W以下）でいい、でもとにかく丈夫なのがいいわん", "score": 0, "next": null, "keywords": ["USB-C ケーブル 60W 高耐久 ナイロン 断線しにくい Anker Baseus"] }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "ナイロン編み込みUSB-Cケーブル！長さは何mがいいわん？",
+      "options": [
+        { "label": "1m前後の標準的な長さがいいわん", "score": 1, "next": null, "keywords": ["USB-C ケーブル ナイロン編み込み 1m 急速充電 Anker CIO Baseus"] },
+        { "label": "2m以上の長いケーブルが欲しいわん（ベッドサイド用など）", "score": 2, "next": null, "keywords": ["USB-C ケーブル ナイロン 2m 長い 急速充電 Anker UGREEN Baseus"] },
+        { "label": "0.3m〜0.5mの短いケーブルがいい（デスク整理用）", "score": 0, "next": null, "keywords": ["USB-C ケーブル 短い 0.5m ナイロン 急速充電 Anker CIO"] }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Lightningケーブル耐久重視！MFi認証（Apple公式認定）は必要だわん？",
+      "options": [
+        { "label": "Apple MFi認証必須！純正品と同じ品質が欲しいわん", "score": 2, "next": 25 },
+        { "label": "MFi認証がなくても安くて丈夫ならOKだわん", "score": 0, "next": null, "keywords": ["Lightning ケーブル 耐久 安い コスパ ナイロン 断線しにくい"] },
+        { "label": "今後USB-Cに移行予定だからコスパ重視でいいわん", "score": 1, "next": null, "keywords": ["Lightning ケーブル MFi コスパ Anker PowerLine"] }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "MFi認証Lightningケーブル！長さはどのくらいが欲しいわん？",
+      "options": [
+        { "label": "1m〜1.2mの使いやすい標準的な長さだわん", "score": 1, "next": null, "keywords": ["Lightning ケーブル MFi認証 1m Anker PowerLine III 編み込み 高耐久"] },
+        { "label": "2mの長いケーブルが欲しいわん", "score": 2, "next": null, "keywords": ["Lightning ケーブル MFi認証 2m 長い Anker PowerLine III 編み込み"] },
+        { "label": "短くてスッキリ！0.3m程度のケーブルがいいわん", "score": 0, "next": null, "keywords": ["Lightning ケーブル MFi認証 短い 0.3m コンパクト Anker"] }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "マルチケーブル！どの端子の組み合わせが欲しいわん？",
+      "options": [
+        { "label": "USB-C＋Lightningの2in1ケーブルが欲しいわん", "score": 1, "next": null, "keywords": ["USB-C Lightning 2in1 ケーブル 急速充電 Anker Baseus マルチ"] },
+        { "label": "USB-C＋Lightning＋MicroUSBの3in1ケーブルが欲しいわん", "score": 2, "next": null, "keywords": ["3in1 ケーブル USB-C Lightning MicroUSB Anker Baseus 急速充電"] },
+        { "label": "充電器も複数端子対応のものが欲しいわん", "score": 0, "next": 38 }
+      ]
+    },
+
+    {
+      "id": 27,
+      "text": "コンセント整理！何口のUSB充電ポートがあればいいわん？",
+      "options": [
+        { "label": "3〜4口！家族全員分まとめて充電したいわん", "score": 2, "next": 28 },
+        { "label": "5〜6口以上！デスク周りの機器を全部まとめたいわん", "score": 1, "next": 32 },
+        { "label": "2口程度で十分、スッキリ使いたいわん", "score": 0, "next": 29 }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "3〜4口充電器！急速充電対応かどうかを重視するわん？",
+      "options": [
+        { "label": "全ポートで急速充電を使いたいわん！", "score": 2, "next": null, "keywords": ["USB充電器 4ポート USB-C USB-A 急速充電 PD GaN Anker 521 UGREEN"] },
+        { "label": "1〜2ポートだけ急速充電できれば十分だわん", "score": 1, "next": null, "keywords": ["USB充電器 4ポート USB-C USB-A 急速充電 2ポートPD Anker UGREEN"] },
+        { "label": "急速は不要！とにかく口数だけ欲しいわん（コスパ重視）", "score": 0, "next": null, "keywords": ["USB充電器 4ポート USB-A 急速なし コスパ 家族 Anker PowerPort"] }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "2口充電器！USB-CとUSB-Aの組み合わせが欲しいわん？",
+      "options": [
+        { "label": "USB-Cだけ2ポート！これからの規格でいきたいわん", "score": 2, "next": 30 },
+        { "label": "USB-C×1＋USB-A×1で新旧どちらにも対応したいわん", "score": 1, "next": 31 },
+        { "label": "USB-Aだけ2口の昔ながらタイプでいいわん", "score": 0, "next": null, "keywords": ["USB充電器 2ポート USB-A 急速充電 Anker PowerPort UGREEN"] }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "USB-C×2ポート充電器！出力は何Wがいいわん？",
+      "options": [
+        { "label": "2ポート合計で35〜40W！iPhoneとタブレットを同時急速充電したいわん", "score": 1, "next": null, "keywords": ["USB-C 2ポート 急速充電 40W GaN Anker 521 CIO 小型"] },
+        { "label": "2ポート合計で67W以上！MacBookとスマホを同時充電したいわん", "score": 2, "next": null, "keywords": ["USB-C 2ポート 67W GaN 充電器 MacBook スマホ 同時 Anker 736 CIO UGREEN"] },
+        { "label": "合計100W以上！PC2台でも対応できるのが欲しいわん", "score": 0, "next": null, "keywords": ["USB-C 2ポート 100W GaN 充電器 PC 2台 Anker 747 UGREEN CIO"] }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "USB-C＋USB-A充電器！出力は何Wが理想だわん？",
+      "options": [
+        { "label": "合計20〜30W！iPhoneとAirPodsを一緒に充電したいわん", "score": 0, "next": null, "keywords": ["USB-C USB-A 2ポート 30W PD 急速充電 Anker CIO iPhone AirPods"] },
+        { "label": "合計45〜65W！スマホとタブレットを急速充電したいわん", "score": 1, "next": null, "keywords": ["USB-C USB-A 2ポート 65W GaN PD 急速充電 Anker 521 UGREEN CIO"] },
+        { "label": "合計100W以上！PCからAirPodsまで全部まとめたいわん", "score": 2, "next": null, "keywords": ["USB-C USB-A 2ポート 100W GaN PD 急速充電 Anker 747 UGREEN 全対応"] }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "5口以上の多ポート充電器！デスク据え置き用だわん？",
+      "options": [
+        { "label": "デスクに置いてコードをすっきりまとめたいわん", "score": 2, "next": null, "keywords": ["USB充電器 6ポート デスク USB-C USB-A GaN PD Anker 568 UGREEN 家族"] },
+        { "label": "電源タップにもなる多ポート充電器が欲しいわん", "score": 1, "next": null, "keywords": ["電源タップ USB-C USB-A 急速充電 多ポート Anker PowerStrip UGREEN"] },
+        { "label": "旅行用！海外でも使えるマルチ電圧対応の多ポートが欲しいわん", "score": 0, "next": null, "keywords": ["USB充電器 多ポート 旅行 海外対応 マルチ電圧 100-240V Anker UGREEN"] }
+      ]
+    },
+
+    {
+      "id": 33,
+      "text": "持ち運び用充電器！どのくらいの小ささを求めているわん？",
+      "options": [
+        { "label": "ポケットに入るコンパクト！超小型の充電器が欲しいわん", "score": 2, "next": 34 },
+        { "label": "カバンに入れる程度のコンパクトさでOKだわん", "score": 1, "next": 36 },
+        { "label": "折りたたみプラグで、コンセントへの直差しができるのがいいわん", "score": 0, "next": 37 }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "超小型充電器！何ワットを求めているわん？",
+      "options": [
+        { "label": "20W！iPhoneを急速充電できる最小サイズが欲しいわん", "score": 1, "next": null, "keywords": ["USB-C 20W 超小型 充電器 Anker nano CIO SMARTCOBY 急速充電 コンパクト"] },
+        { "label": "30W！サイズは小さくても高出力が欲しいわん", "score": 2, "next": 35 },
+        { "label": "45W以上！コンパクトでも最高出力を求めるわん", "score": 0, "next": null, "keywords": ["USB-C 45W 小型 GaN 充電器 Anker CIO nano UGREEN コンパクト 急速"] }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "30W超小型充電器！GaN（窒化ガリウム）採用は求めているわん？",
+      "options": [
+        { "label": "GaN採用！小さくて熱くならない最先端技術が欲しいわん", "score": 2, "next": null, "keywords": ["USB-C 30W GaN 超小型 充電器 Anker nano III CIO UGREEN 窒化ガリウム"] },
+        { "label": "GaNでなくてもいい。コスパよく30Wが出れば十分だわん", "score": 0, "next": null, "keywords": ["USB-C 30W 小型 充電器 コスパ Anker CIO UGREEN 持ち運び"] },
+        { "label": "GaNの意味はわからないけど、小さくて早い充電器がいいわん", "score": 1, "next": null, "keywords": ["USB-C 30W 小型 GaN 充電器 Anker nano 急速充電 軽量"] }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "カバン収納用充電器！何ポート欲しいわん？",
+      "options": [
+        { "label": "1ポートでシンプルにまとめたいわん", "score": 0, "next": null, "keywords": ["USB-C 65W GaN 1ポート 旅行 充電器 Anker CIO MacBook iPhone コンパクト"] },
+        { "label": "USB-CとUSB-Aの2ポートで柔軟に対応したいわん", "score": 1, "next": null, "keywords": ["USB-C USB-A 2ポート GaN 旅行 充電器 Anker 521 CIO UGREEN 持ち運び"] },
+        { "label": "3ポート以上！旅行先で家族全員の充電器を1つにまとめたいわん", "score": 2, "next": null, "keywords": ["USB-C USB-A 3ポート 旅行充電器 GaN Anker 523 UGREEN 家族 軽量"] }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "折りたたみプラグ充電器！出力と用途はどちらだわん？",
+      "options": [
+        { "label": "iPhoneの20W急速充電用！折りたたみの超コンパクトが欲しいわん", "score": 1, "next": null, "keywords": ["USB-C 20W 折りたたみ プラグ 充電器 Anker CIO コンパクト iPhone"] },
+        { "label": "30〜65W！PCもスマホも使える折りたたみ充電器が欲しいわん", "score": 2, "next": null, "keywords": ["USB-C 65W 折りたたみ プラグ GaN 充電器 Anker CIO UGREEN MacBook"] },
+        { "label": "海外でも使える！折りたたみプラグ＋マルチ電圧対応が欲しいわん", "score": 0, "next": null, "keywords": ["折りたたみ プラグ USB-C 海外対応 充電器 マルチ電圧 Anker UGREEN"] }
+      ]
+    },
+
+    {
+      "id": 38,
+      "text": "複数ポート急速充電！USBのタイプはどれが欲しいわん？",
+      "options": [
+        { "label": "USB-C×2以上！全部USB-Cで統一したいわん（PC対応）", "score": 2, "next": null, "keywords": ["USB-C 2ポート以上 GaN 急速充電 65W PC Anker 736 CIO UGREEN"] },
+        { "label": "USB-C×2＋USB-A×1以上！色々な機器を同時接続したいわん", "score": 1, "next": null, "keywords": ["USB-C USB-A 3ポート GaN PD 急速充電 Anker 523 UGREEN CIO 家族"] },
+        { "label": "USB-C×1＋USB-A×2以上！古い機器も接続したいわん", "score": 0, "next": null, "keywords": ["USB-C USB-A 3ポート GaN 急速充電 Anker 521 UGREEN CIO 旧機器対応"] }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+
+    {
+      "id": 41,
+      "text": "PC充電対応！MacBookとWindowsノートPC、どちらだわん？",
+      "options": [
+        { "label": "MacBook Air / Proを充電したいわん", "score": 1, "next": 42 },
+        { "label": "WindowsノートPC（Dell・Lenovo・HPなど）を充電したいわん", "score": 0, "next": 43 },
+        { "label": "どちらも使っているわん（マルチ環境）", "score": 2, "next": 43 }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "MacBook充電！何インチのMacBookを使っているわん？",
+      "options": [
+        { "label": "MacBook Air（13インチ・最大30W）を使っているわん", "score": 0, "next": null, "keywords": ["MacBook Air 30W USB-C PD GaN 充電器 Anker CIO UGREEN Apple MagSafe代替"] },
+        { "label": "MacBook Air 15インチ・MacBook Pro 14（最大70W前後）だわん", "score": 1, "next": null, "keywords": ["MacBook Air 15 67W 70W USB-C PD GaN 充電器 Anker 737 CIO UGREEN"] },
+        { "label": "MacBook Pro 16インチ（最大140W）だわん", "score": 2, "next": null, "keywords": ["MacBook Pro 16 140W USB-C PD GaN 充電器 Anker 747 UGREEN CIO Apple"] }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "Windows PC充電！何ワットの充電器を使っているか確認したいわん？",
+      "options": [
+        { "label": "45〜65Wくらいのモデルが多い薄型PCを使っているわん", "score": 1, "next": null, "keywords": ["WindowsノートPC 65W USB-C PD GaN 充電器 Anker 736 UGREEN CIO"] },
+        { "label": "100W以上の高性能モデル（ゲーミングPCなど）を使っているわん", "score": 2, "next": null, "keywords": ["ゲーミングノートPC 100W USB-C GaN 充電器 Anker 747 UGREEN Baseus"] },
+        { "label": "古いPCなのでUSB-C充電かどうかわからないわん", "score": 0, "next": null, "keywords": ["ノートPC 充電器 USB-C 対応確認 GaN Anker 65W 100W 互換 UGREEN"] }
+      ]
+    },
+
+    {
+      "id": 44,
+      "text": "ワイヤレス充電！どのデバイスで使いたいわん？",
+      "options": [
+        { "label": "iPhoneをMagSafeワイヤレス充電したいわん", "score": 2, "next": 45 },
+        { "label": "AirPodsやApple Watch、スマートウォッチも一緒に充電したいわん", "score": 1, "next": 46 },
+        { "label": "AndroidのQi対応スマホをワイヤレス充電したいわん", "score": 0, "next": null, "keywords": ["Qi ワイヤレス充電器 Android 15W 急速 スタンド Anker 315 UGREEN Belkin"] }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "iPhoneワイヤレス充電！置き型とスタンド型、どちらがいいわん？",
+      "options": [
+        { "label": "平らに置けるパッド型（シンプルでコンパクト）がいいわん", "score": 0, "next": null, "keywords": ["iPhone MagSafe ワイヤレス充電 パッド 15W Anker 737 Belkin Apple純正"] },
+        { "label": "縦置きできるスタンド型！FaceIDで顔認証できる向きがいいわん", "score": 2, "next": null, "keywords": ["iPhone MagSafe ワイヤレス充電 スタンド 縦置き Anker 633 Moft Belkin"] },
+        { "label": "どこにでも置けるフレキシブルアーム型が欲しいわん", "score": 1, "next": null, "keywords": ["MagSafe ワイヤレス充電 フレキシブル アーム スタンド iPhone 15W"] }
+      ]
+    },
+    {
+      "id": 46,
+      "text": "マルチワイヤレス充電！何台を同時充電したいわん？",
+      "options": [
+        { "label": "iPhone＋AirPods！2台同時ワイヤレス充電がしたいわん", "score": 1, "next": null, "keywords": ["MagSafe ワイヤレス充電 iPhone AirPods 2台同時 Anker 637 Belkin"] },
+        { "label": "iPhone＋AirPods＋Apple Watch！3台同時が欲しいわん", "score": 2, "next": null, "keywords": ["MagSafe 3in1 ワイヤレス充電 iPhone AirPods Apple Watch Anker 3合1 Belkin"] },
+        { "label": "Galaxy＋Galaxy Buds！Samsung機器まとめてワイヤレス充電したいわん", "score": 0, "next": null, "keywords": ["Samsung Qi ワイヤレス充電 Galaxy Galaxy Buds 2台同時 Wireless Charger Duo"] }
+      ]
+    },
+
+    {
+      "id": 47,
+      "text": "スタンド型充電器！どのスマホ用を探しているわん？",
+      "options": [
+        { "label": "iPhone用スタンド充電器（MagSafe対応）を探しているわん", "score": 2, "next": null, "keywords": ["iPhone MagSafe スタンド型 充電器 縦置き Anker 633 Belkin Moft BoostUp"] },
+        { "label": "Android（Galaxy・Pixel）用スタンド充電器を探しているわん", "score": 1, "next": null, "keywords": ["Qi Qi2 ワイヤレス スタンド型 充電器 Android Galaxy Pixel Anker Belkin"] },
+        { "label": "Qi2対応！iPhone/Android両対応のスタンドが欲しいわん", "score": 0, "next": null, "keywords": ["Qi2 ワイヤレス スタンド充電器 iPhone Android 対応 15W Anker Belkin"] }
+      ]
+    },
+    {
+      "id": 48,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+    {
+      "id": 49,
+      "text": "（予備）",
+      "options": [
+        { "label": "予備A", "score": 0, "next": null },
+        { "label": "予備B", "score": 1, "next": null },
+        { "label": "予備C", "score": 2, "next": null }
+      ]
+    },
+
+    {
+      "id": 50,
+      "text": "Lightningユーザー！今後USB-Cへの移行（iPhone 15以降）は考えているわん？",
+      "options": [
+        { "label": "次はUSB-Cに移行する！でも今はLightningケーブルが欲しいわん", "score": 1, "next": null, "keywords": ["Lightning ケーブル MFi 高耐久 Anker PowerLine III Apple 急速充電対応"] },
+        { "label": "しばらくLightningのiPhoneを使い続けるわん", "score": 0, "next": null, "keywords": ["Lightning ケーブル MFi認証 Anker PowerLine+ 1m 長い Apple 高品質"] },
+        { "label": "Lightning→USB-Cの変換アダプタも気になるわん", "score": 2, "next": null, "keywords": ["Lightning USB-C 変換アダプタ MFi認証 Apple iPhone 充電 Anker"] }
+      ]
+    }
+  ]
+}
